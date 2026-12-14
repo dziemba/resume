@@ -28,7 +28,7 @@ Confirmed by Niko on 2026-12-14: one Spotify entry with no team names or codenam
 
 ## Fourth-review edits, waiting for Niko (2026-12-14)
 
-Applied on Niko's "go": a result and the 3,000 engineers in the summary; the scope line cut to "with a cross-team scope"; the first CI bullet split in two; "happens in them" for the monorepo shares; heading "GitHub traffic and pull requests"; shorter `api_host` and git cache sentences (the cache bullet no longer says why merge commits are computed). Header says "relocating to Amsterdam" (see `scope.md`). About 1,220 words, two pages. Not achieved: the Spotify entry still runs five lines onto page 2; ending it on page 1 means cutting one more bullet, which is Niko's call.
+Applied on Niko's "go": a result and the 3,000 engineers in the summary; the scope line cut to "with a cross-team scope"; the first CI bullet split in two; "happens in them" for the monorepo shares; heading "GitHub traffic and pull requests"; shorter `api_host` and git cache sentences (the cache bullet no longer says why merge commits are computed). Header says "relocating to Amsterdam" (see `scope.md`). About 1,220 words, two pages. The Spotify entry still runs five lines onto page 2; Niko: "leave it" (2026-12-14).
 
 ## Gaps from the reviews that stay open (2026-12-14)
 
