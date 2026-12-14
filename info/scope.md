@@ -12,3 +12,4 @@
 - Public facts: Spotify's moves to Buildkite and to GitHub Enterprise Cloud are public and can be mentioned (Niko, 2026-12-14).
 - PR counts: probably not on the resume (Niko, 2026-12-14).
 - Figures: scale figures (cores, memory, builds per day, requests per second, repository counts) may appear on the resume where they help (Niko, 2026-12-14).
+- Relocation timing: "relocating to amsterdam ASAP (i.e. once I get an offer)" (Niko, 2026-12-14). This replaces "in 2027". The header now says "relocating to Amsterdam" with no year; the wording is Claude's. His notice period at Spotify is not recorded.

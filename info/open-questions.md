@@ -26,6 +26,10 @@ Confirmed by Niko on 2026-12-14: one Spotify entry with no team names or codenam
 - "Got GitHub to add an `api_host` setting" for his "I pushed github to build this".
 - `render.py` did not produce the named PDF in Claude's session (headless Chrome exits with an error after writing the file); the page count was checked on a PDF printed directly from `resume.html`.
 
+## Fourth-review edits, waiting for Niko (2026-12-14)
+
+Applied on Niko's "go": a result and the 3,000 engineers in the summary; the scope line cut to "with a cross-team scope"; the first CI bullet split in two; "happens in them" for the monorepo shares; heading "GitHub traffic and pull requests"; shorter `api_host` and git cache sentences (the cache bullet no longer says why merge commits are computed). Header says "relocating to Amsterdam" (see `scope.md`). About 1,220 words, two pages. Not achieved: the Spotify entry still runs five lines onto page 2; ending it on page 1 means cutting one more bullet, which is Niko's call.
+
 ## Gaps from the reviews that stay open (2026-12-14)
 
 Niko answered the first 20 questions of the second review on 2026-12-14; the answers are in `spotify.md` under "Answers to the second review". What they did not settle:
