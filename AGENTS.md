@@ -6,6 +6,14 @@ This repo exists to produce Niko's resume. The work is done by Claude, with Niko
 
 The goal is a resume that is accurate and reads like a person wrote it. Speed does not matter here. A slow, correct resume beats a fast one with a guessed date or an inflated claim.
 
+## This repo is private
+
+This repo is private and will never be shared. The only thing anyone else will ever see is the finished resume (eventually a PDF).
+
+- It is fine to keep non-public information here: internal project names, raw work dumps, personal details, candid notes.
+- Do not push, publish or share the repo or any file in it.
+- The resume is the one shared artifact, so check with Niko before non-public information from `info/` goes into it.
+
 ## Current phase: collecting information
 
 We are only gathering material for now. Do not draft the resume, or sections of it, until Niko says collection is done.
