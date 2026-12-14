@@ -34,10 +34,5 @@
 
 ## Outside work
 
-- Any other work during or before university besides Sykus?
-- Open source, side projects, talks or writing worth including?
-- Spoken languages.
-
-## Contact details
-
-- Which details should the new resume carry besides name and email (location, phone, LinkedIn, GitHub, website)?
+- Open source, side projects, talks, writing: nothing worth mentioning (Niko, 2026-12-14). Closed.
+- Any other work during or before university besides Sykus? LinkedIn shows nothing earlier.

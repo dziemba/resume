@@ -7,3 +7,4 @@
 - Dates: record months as well as years (Niko, 2026-12-14, after first saying years were fine). How dates are displayed is decided at writing time.
 - Titles: Niko asked for consistency between "Staff Engineer" and "Staff Software Engineer" and said the difference does not matter (2026-12-14). Claude's pick: "Staff Engineer" for both SoundCloud and Spotify, matching LinkedIn. Senior roles stay "Senior Software Engineer", as on both LinkedIn and the 2021 resume.
 - Target employers: mostly tech, maybe finance/trading. No government. No visa needed (Niko, 2026-12-14). The resume itself stays general-purpose.
+- Location: based in Berlin, looking to relocate to Amsterdam in 2027 (Niko, 2026-12-14).
