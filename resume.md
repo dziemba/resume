@@ -110,7 +110,9 @@ University of Hannover, Computer Science, 2011 – 2014
 ## Skills
 
 - **Languages:** Java, Go, C++; earlier Scala and Ruby
-- **Technologies:** Bazel, Buildkite, BuildBuddy, Kubernetes and GKE, Google Cloud, AWS, Envoy, GitHub Enterprise Server and Cloud, Docker
+- **CI and build:** Bazel, Buildkite, BuildBuddy remote execution, Docker
+- **Infrastructure:** Kubernetes and GKE, Google Cloud, AWS, Linux, Envoy
+- **Version control:** GitHub Enterprise Server and Cloud, GitHub REST and GraphQL APIs, git and LFS protocols
 
 ## Languages
 

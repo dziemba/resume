@@ -35,7 +35,7 @@ Niko answered the first 20 questions of the second review on 2026-12-14; the ans
 
 All numbered questions are answered except the technologies line. Answers are in `spotify.md`, `soundcloud.md`, `ad2games.md`, `sykus.md`, `skills.md` and `xhive.md`.
 
-- Technologies line: Claude gave Niko a numbered list of options on 2026-12-14; he will say which to keep. Also whether BuildBuddy and GitHub Expert Services may be named publicly.
+- Whether BuildBuddy and GitHub Expert Services may be named publicly. Asked twice, not answered.
 - Years on the Spotify sub-sections come from the dump and need Niko's check, build security (2023 – 2024) in particular.
 - Sykus: the draft leaves out that only two schools used it. Niko has not commented.
 

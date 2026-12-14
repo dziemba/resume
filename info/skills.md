@@ -30,3 +30,7 @@ Source: Niko.
 - C++: "i'm okay with hand-written".
 - Xhive controller firmware: not hand-written.
 - Niko asked for a numbered list of technology options to pick from for the skills section.
+
+## Skills section picks — 2026-12-14
+
+Niko chose from Claude's numbered list: Java, Go, C++, Scala, Ruby; Bazel, Buildkite, BuildBuddy / remote build execution, Docker; Kubernetes, GKE, Google Cloud, AWS; Envoy; and for version control GitHub Enterprise Server and Cloud, the GitHub APIs and git internals, as "maybe 2 nice points from this". He also asked for "some linux stuff (excl. netboot)"; the draft lists plain "Linux". Not picked: Rust, Starlark, Jenkins, Tekton, GoCD, Puppet, the data stores, Spark, cosign and the rest. He added: "I never know what to really include here and whatnot".
