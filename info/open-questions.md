@@ -5,7 +5,7 @@ Most collection questions are answered. What is left is either optional or a dec
 ## Draft status
 
 - `resume.md` is still the long first draft (about 1,300 words, roughly three pages).
-- Claude proposed cutting it to about two pages in Niko's confirmed priority order: fold strategy and evaluation into the migration bullet, merge the proxy bullets, shorten gravy, combine RFCs and mentoring, and drop backup and restore, the pull-through git cache and the vaguest SoundCloud bullets. Niko has not yet said to go ahead, so the cut has not been made.
+- Claude proposed cutting it to about two pages in Niko's confirmed priority order: fold strategy and evaluation into the migration bullet, merge the proxy bullets, shorten gravy, combine RFCs and mentoring, and drop backup and restore, the pull-through git cache and the vaguest SoundCloud bullets. Niko said on 2026-12-14 to leave the cut for now and do it later. Do not cut until he asks.
 - Dump-based claims: confirmed by Niko as "all correct" (see `spotify.md`).
 - Scale figures: approved by Niko.
 - Still open: anything that sounds unlike Niko.
@@ -32,7 +32,6 @@ The draft says what was built and at what scale, but rarely what changed as a re
 
 ## Follow-ups from Niko's preferences (2026-12-14)
 
-- Proxy analytics: what was the request data from the proxy used for afterwards (reports, decisions, problems found)? He named this as a highlight, and the draft does not mention it.
 - Mentoring line: Niko dislikes hand-holding junior engineers. Claude recommends dropping the 1:1 line from the Spotify entry.
 - Order: Claude recommends moving the proxy higher in the Spotify entry, since it is his favourite work and the kind he wants more of.
 - "Why are you leaving?" has a simple answer for interviews: the move to Amsterdam.

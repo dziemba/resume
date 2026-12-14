@@ -126,3 +126,8 @@ Facts below were confirmed or corrected by Niko directly. Where they differ from
 ### Dump-based claims in the first draft — 2026-12-14
 
 Niko confirmed as "all correct" the claims Claude listed from the dump files: he wrote the 2023 CI strategy; he led the three-month Buildkite evaluation; the legacy CI system is Jenkins-based; the monorepo design story (short-lived pods could not keep Bazel warm, long-lived agents with persistent Bazel servers and local SSD caches, all monorepo builds off the legacy system in January 2025); the proxy attributes every request to its caller and can rewrite expensive requests, which GitHub's cloud does not offer; gravy was built within a week; he found, patched and reported the backup-utils bug; about 50 RFCs, design docs and strategy docs.
+
+### What the proxy's request data is used for — 2026-12-14
+
+- In Niko's words: it "allows us to see exactly each single api request in detail, so we can ask which integration is doing what, exceeds rate limits, which endpoints are slow/timeout on GH side" and more.
+- This is the part of the proxy work he values most alongside the networking: the data for analysis and later problem-solving.
