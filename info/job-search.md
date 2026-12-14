@@ -80,3 +80,18 @@ Niko's minimum is 200k EUR liquid compensation. Rough sort from approximate pay 
 - Skills line exposure (Claude's caution): Postgres and Bigtable are listed, and the only recorded work with them is the gravy proof of concept, which agents wrote under his direction. Expect questions on schema design or tuning.
 - SoundCloud promotion to Staff: no key project behind it ("just because I was good I guess"). Have a plain answer ready.
 - Cost: "cost was never really an issue, growth was more important". Useful if asked what the migrations saved.
+
+## Before applying — Claude's checklist (2026-12-14)
+
+Claude's advice after Niko asked what to do before applying besides coding practice in Java. Opinions from general knowledge of hiring processes, not facts from Niko and not checked against any company's current process.
+
+1. Coding practice in Java, by hand: plain editor, no AI assistance, timed, talking aloud. He has not hand-written code in a year, so the typing and the standard library need to come back before the algorithms do. Medium difficulty is enough for most staff infrastructure loops; trading firms ask harder.
+2. System design outside his own field. He will be asked to design things that are not CI (a rate limiter, a job scheduler, a cache, a metrics pipeline). Practise the format: requirements, numbers, design, failure modes, in 45 minutes.
+3. Project deep-dives: four stories he can tell for 30 minutes each with numbers, trade-offs, what went wrong and what he would change (CI migration, remote build execution, the proxy, the slow-merge investigation).
+4. Behavioural stories for a staff role: a disagreement he won and one he lost, a project that failed or slipped, influencing without authority, working with a weak contributor. His dislike of hand-holding should not come out as contempt.
+5. Prepared answers, already noted under "Interview notes": the degree, why he is leaving, how much he codes by hand, the SoundCloud promotion, what the migrations saved.
+6. Referrals before cold applications: former Spotify and SoundCloud colleagues at the target companies.
+7. Order: interview first at one or two companies he cares less about, then the top choices.
+8. LinkedIn updated to match the resume (education in particular) before the first application.
+9. Logistics: three months' notice (so decide when to start applying); check the contract for a non-compete clause; check equity vesting and bonus dates before resigning; the Dutch expat tax ruling with an adviser before signing; current pay data for the target companies.
+10. One real upload of the PDF to an application form to see what it pre-fills (still open from the parser checks).
