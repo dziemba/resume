@@ -14,20 +14,22 @@ This repo is private and will never be shared. The only thing anyone else will e
 - Do not push, publish or share the repo or any file in it.
 - The resume is the one shared artifact, so check with Niko before non-public information from `info/` goes into it.
 
-## Current phase: collecting information
+## Current phase: writing
 
-We are only gathering material for now. Do not draft the resume, or sections of it, until Niko says collection is done.
+Niko declared collection done on 2026-12-14 and asked for the first draft. The resume lives in `resume.md`, written from the material in `info/`. The draft is long on purpose; it gets cut and polished together with Niko.
 
-During collection:
+- Every statement in `resume.md` must trace back to something in `info/`. If a claim rests only on an unverified dump file, list it in `info/open-questions.md` until Niko confirms it.
+- Decisions about what goes in, what gets cut and how things are worded are Niko's. Give a recommendation, then ask.
+- Output is markdown. PDF export is a later concern; do not build tooling for it yet.
+
+## Recording new information
+
+New facts still come up while writing. When they do:
 
 - Record what Niko says in `info/`, one markdown file per topic (for example one per employer, plus education, skills, projects). Create files as topics come up.
 - Keep Niko's own wording and details. Raw and complete is better than polished here; editing happens in the writing phase.
 - Note where each fact came from when it is not Niko directly (an old CV, LinkedIn, a repo, a public page).
 - Track gaps and unanswered questions in `info/open-questions.md`, and remove them once they are answered.
-
-## Later phase: writing
-
-Once Niko says so, write the resume to `resume.md` from the material in `info/`. Output is markdown. PDF export is a later concern; do not build tooling for it yet.
 
 ## Ask, don't guess
 

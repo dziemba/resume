@@ -1,0 +1,113 @@
+# Niko Dziemba
+
+Staff Engineer, developer infrastructure
+
+Berlin, Germany (relocating to Amsterdam in 2027) · EU citizen · niko@dziemba.com
+
+## Summary
+
+Staff engineer working on developer infrastructure: continuous integration, build systems and version control. At Spotify I set the technical direction for CI and led its migration to Buildkite, built the CI and remote build setup for the Bazel monorepos, and built the proxy that all of Spotify's GitHub traffic runs through. Before that I spent five years at SoundCloud on anti-abuse systems and engineering productivity. I usually write the strategy or RFC and then build the core of the system myself.
+
+## Experience
+
+### Spotify — Staff Engineer
+
+Berlin · Jan 2022 – present
+
+Part of the Platform organization, with a cross-team scope covering CI, build systems and version control.
+
+**CI migration to Buildkite**
+
+- Wrote the 2023 technical strategy for Spotify's CI platform and led the three-month evaluation of Buildkite that settled the build-or-buy decision.
+- Led the migration from the legacy Jenkins-based CI system to Buildkite on Kubernetes, with many engineers contributing. About half of roughly 2,000 repositories have moved so far, along with all monorepos.
+- Designed and built the compiler that translates existing build definitions into Buildkite pipelines. Teams switch with a one-line change and can switch back, and most pipelines worked without further changes.
+- Built the Buildkite agent platform on Kubernetes, including autoscaling, agent priority, GPU pools, artifact retention and queue metrics. It runs about 17,000 builds a day on three clusters with 30,000 cores and 90 TiB of memory.
+
+**Monorepo CI and remote build execution**
+
+- Designed and built CI for the Bazel backend monorepo, which now has about 3,000 components. After measuring that short-lived Kubernetes pods could not keep Bazel warm, moved to long-lived Buildkite agents with persistent Bazel servers and local SSD caches. All monorepo builds left the legacy system in January 2025, and the data monorepo later started directly on the same setup.
+- Wrote the RFC for remote build execution and delivered it: self-hosted BuildBuddy executors on GKE replaced a hand-built cluster, after a comparison at list prices put a managed service at 2 to 10 times the cost. It runs in production for the backend and data monorepos on 14,000 cores and 50 TiB of memory, and builds for small changes take 3 to 5 minutes.
+
+**GitHub platform**
+
+- Designed and built, mostly alone, the Envoy proxy that all of Spotify's GitHub traffic passes through during the move from GitHub Enterprise Server to GitHub Enterprise Cloud with data residency. It handles about 500 requests per second from about 3,000 people and several hundred integrations, including third-party services. It attributes every API request to its caller and can rewrite expensive requests, neither of which the cloud product offers. The filters are written in Rust.
+- Moved developer tooling and services owned by other teams onto the proxy, and worked with GitHub's Expert Services engineer on the hardest technical parts of the migration. Both monorepos and more than 100 other repositories are on GitHub Enterprise Cloud so far.
+- Wrote the RFC for Spotify-owned pull requests, which moves pull request data and workflows off GitHub's rate-limited API, and then proved it with a proof of concept: a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, so integrations can move by changing a base URL. Built it within a week by directing AI coding agents against a target they could verify, since every response can be compared with GitHub's own. It held 10 times production load on both Postgres and Bigtable, and GitHub's merge queue merged a pull request approved only through the new system. It is now being built for production.
+- Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably. It runs as a production service.
+- Built backup and restore for GitHub Enterprise Server to cloud storage, with monitoring and a recovery plan. Found a bug in GitHub's backup tooling that made restores repeat work, patched it and reported it to GitHub.
+
+**Build security**
+
+- Designed and built most of the system that removed long-lived service account keys from CI. Builds in thousands of repositories now receive short-lived credentials, and no long-lived keys remain.
+
+**Direction and mentoring**
+
+- Wrote about 50 RFCs, design documents and strategy documents that set the direction for CI and version control.
+- Held regular 1:1s with two or three engineers at a time.
+
+### SoundCloud — Staff Engineer, Backend Engineering Productivity
+
+Berlin · Oct 2020 – Jan 2022
+
+- Created and ran the self-hosted CI system: a GoCD server with self-managed agents on AWS and GCP, with about 500 pipelines serving about 150 engineers.
+- Designed, built and maintained internal Scala and Java libraries used by hundreds of services, covering HTTP and Protobuf RPC, DNS-based load balancing and monitoring adapters.
+- Coordinated technical changes across the engineering organization.
+- Wrote guidelines and runbooks and built automated reporting to find and reduce tech debt across all engineering teams.
+- Advised engineering teams on architecture and mentored other engineers.
+
+### SoundCloud — Senior Software Engineer, Backend Engineering Productivity
+
+Berlin · Jul 2018 – Sep 2020
+
+- Improved the performance of critical JVM backend services through profiling, load testing, A/B testing and GC tuning.
+- Built tooling that applied a change across hundreds of git repositories and opened the pull requests automatically. It was used for dependency upgrades and other mechanical changes.
+- Maintained core platform backend services in Scala, Java, Go and Ruby.
+- Improved the in-house engineering CLI, written in Go, to simplify local development and deployments.
+- Created and maintained Docker base images for production and development.
+
+### SoundCloud — Senior Software Engineer, Anti-Abuse
+
+Berlin · Feb 2017 – Jun 2018
+
+- Designed, built and maintained real-time systems that fight spam and fraud across the platform.
+- Implemented protections against account takeover, such as logins with stolen credentials and brute-force attacks.
+- Worked with data scientists to bring machine learning models into production, using Spark.
+
+### ad2games — Senior Software Engineer, Backend
+
+Berlin · Aug 2014 – Jan 2017
+
+A small ad-tech startup that ran web advertising for computer games.
+
+- Built a high-performance ad server that handled thousands of requests per second with sub-millisecond latencies.
+- Contributed to internal backend systems in Go and Ruby.
+
+### Sykus GbR — Co-Founder and Lead Engineer
+
+Hannover · Jun 2011 – Jul 2014
+
+- Co-founded a small company with a friend while at university. We built and sold a complete system for school computers: Linux machines provisioned automatically over network boot, central file storage for students, filtered web access, and classroom controls for teachers such as locking screens.
+
+## Personal project
+
+### Xhive
+
+2024 – present
+
+- A groove box for the iPad that I make techno with: a step sequencer driving its own synthesizers and effects, written in C++23 on CoreAudio and Metal, with real-time audio inside the iPad's CPU budget.
+- Includes custom firmware for two hardware MIDI controllers.
+- Hand-written for the first two years. Since late 2026 I build it by directing AI coding agents, checked by about 5,000 automated tests, thread and real-time sanitizer builds, and benchmarks.
+- I have finished tracks with it and recorded a one-hour set.
+
+## Education
+
+University of Hannover, Computer Science, 2011 – 2014
+
+## Skills
+
+- **Languages:** Java, Go, C++, Rust; earlier Scala and Ruby
+- **Technologies:** Bazel, Buildkite, BuildBuddy, Kubernetes and GKE, Google Cloud, AWS, Envoy, GitHub Enterprise Server and Cloud, Docker
+
+## Languages
+
+German (native), English (near-native)
