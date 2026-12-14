@@ -95,3 +95,13 @@ Claude's advice after Niko asked what to do before applying besides coding pract
 8. LinkedIn updated to match the resume (education in particular) before the first application.
 9. Logistics: three months' notice (so decide when to start applying); check the contract for a non-compete clause; check equity vesting and bonus dates before resigning; the Dutch expat tax ruling with an adviser before signing; current pay data for the target companies.
 10. One real upload of the PDF to an application form to see what it pre-fills (still open from the parser checks).
+
+### System design practice — Claude's suggestion (2026-12-14)
+
+Niko asked how to train for system design interviews. Claude's advice, from general knowledge:
+
+- Learn one fixed structure and use it every time: clarify requirements and scale, estimate numbers, sketch the API and data model, draw the high-level design, go deep on one or two parts, then failure modes and trade-offs.
+- Practise out loud, timed at 45 minutes, drawing in a whiteboard tool, about 10 to 12 problems. Likely for infrastructure roles: rate limiter, distributed job scheduler, distributed cache, key-value store, message queue, metrics or logging pipeline, artifact store, a CI system, a notification system, a URL shortener as a warm-up.
+- Reading: "Designing Data-Intensive Applications" (Kleppmann) for the fundamentals where his notes are thin (databases, replication, consensus); "System Design Interview" volumes 1 and 2 (Alex Xu) for the interview format.
+- Mock interviews: Claude as interviewer for the first rounds, then two or three with a person (a colleague who interviews at staff level, or a paid mock service).
+- Memorise a short list of numbers for estimates (requests per day to per second, sizes, typical latencies and throughput of a database node, a cache and a queue).
