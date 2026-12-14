@@ -4,10 +4,11 @@ Most collection questions are answered. What is left is either optional or a dec
 
 ## Draft status
 
-- `resume.md` was cut on 2026-12-14 at Niko's request, from 1,589 to about 1,200 words. Claude's target is two pages, roughly 900 to 1,000 words, so about 200 words are still to go. The long version is in git history (commit 781f617).
+- `resume.md` was cut on 2026-12-14 at Niko's request, from 1,589 to about 1,200 words. Claude's target is two pages, roughly 900 to 1,000 words. The long version is in git history (commit 781f617).
 - What the cut did: shortened the summary; folded strategy and evaluation into the migration bullet; shortened the proxy bullets (dropped the `gh` `api_host` setting and the monorepo-clone example); shortened Spotify-owned pull requests (dropped Postgres/Bigtable and the merge queue detail); dropped backup and restore; dropped five SoundCloud bullets (tech-debt guidelines, core backend services, the engineering CLI, Docker base images, agent automation); dropped the ad2games "contributed to internal backend systems" bullet; shortened Sykus and the personal projects (dropped the finished tracks and one-hour set).
 - Niko on 2026-12-14: "I like the git cache, keep that for now." The pull-through git cache bullet stays.
-- Still to decide: where the remaining 200 words come from.
+- Second cut, 2026-12-14, approved by Niko ("yes, apply 1 to 6"): removed the CI migration intro paragraph (the Jenkins-based origin moved into the first bullet), Sykus down to one line, personal projects down to one sentence each, removed the "Direction" sub-section with the "about 50 RFCs" figure, dropped "moved tooling and services owned by other teams onto the proxy", shortened the version control skills line. Now about 1,080 words.
+- Claude's recommendation: stop cutting here until there is a PDF layout to check against two pages. Held back as further candidates: merging the two SoundCloud productivity roles, the git cache's second sentence (tarball cache), the "planned to move in 2027" sentence, and "I am now building the production version with half of the team".
 - Dump-based claims: confirmed by Niko as "all correct" (see `spotify.md`).
 - Scale figures: approved by Niko.
 

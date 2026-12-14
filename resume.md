@@ -18,9 +18,7 @@ Part of the Platform organization, with a cross-team scope covering CI, build sy
 
 **CI migration to Buildkite, 2023 – present**
 
-Spotify ran two CI systems, one of them built in-house on top of Jenkins. Maintaining both was a lot of effort, so we consolidated on Buildkite. Buildkite handles the orchestration, and we still host all agents ourselves.
-
-- Wrote the 2023 technical strategy for the CI platform, led the three-month evaluation that settled the build-or-buy decision, and led the migration to Buildkite on Kubernetes in a CI team of six engineers. The monorepos had priority, because the legacy system could not handle their size. The remaining repositories are planned to move in 2027.
+- Wrote the 2023 technical strategy for the CI platform, led the three-month evaluation that settled the build-or-buy decision, and led the migration from an in-house Jenkins-based system to Buildkite on Kubernetes, in a CI team of six engineers. The monorepos had priority, because the legacy system could not handle their size. The remaining repositories are planned to move in 2027.
 - Designed and built the compiler that translates existing build definitions into Buildkite pipelines. Switching is usually a one-line change, and we opened the pull requests ourselves, so the owning teams only had to approve and merge them.
 - Built much of the Buildkite agent platform on Kubernetes, including autoscaling, agent priority and GPU pools. Steps now run in parallel, where the legacy system gave each pipeline a single agent. The platform runs about 17,000 builds a day on three clusters with 30,000 cores and 90 TiB of memory.
 
@@ -32,17 +30,13 @@ Spotify ran two CI systems, one of them built in-house on top of Jenkins. Mainta
 **GitHub platform, 2023 – present**
 
 - Designed and built, mostly alone, the Envoy proxy that all of Spotify's GitHub traffic passes through, with filters written in Rust. It handles about 500 requests per second from about 3,000 people and several hundred integrations. It attributes every API request to its caller and can rewrite expensive requests, neither of which GitHub Enterprise Cloud offers. The request data made it easy to find and block an app that polled the pull request API every second.
-- Moved tooling and services owned by other teams onto the proxy, and worked with GitHub's Expert Services engineer on the hardest technical parts of Spotify's move to GitHub Enterprise Cloud. The team has moved about 600 repositories so far, including the backend and data monorepos.
+- Worked with GitHub's Expert Services engineer on the hardest technical parts of Spotify's move to GitHub Enterprise Cloud. The team has moved about 600 repositories so far, including the backend and data monorepos.
 - Wrote the RFC for Spotify-owned pull requests, since accepted, which moves pull request data and workflows off GitHub's rate-limited API. Proved it with a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, built within a week by directing AI coding agents against a target they could verify: GitHub's own responses. It held 10 times production load. I am now building the production version with half of the team.
 - Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably. It seeds its clones from the git tarball cache for the build agents, which I also wrote.
 
 **Build security, 2023 – 2024**
 
 - Designed and built most of the system that removed long-lived service account keys from CI. Builds in thousands of repositories now receive short-lived credentials, and no long-lived keys remain.
-
-**Direction**
-
-- Wrote about 50 RFCs, design documents and strategy documents that set the direction for CI and version control.
 
 ### SoundCloud — Staff Engineer, Backend Engineering Productivity
 
@@ -76,12 +70,12 @@ Berlin · Aug 2014 – Jan 2017
 
 Hannover · Jun 2011 – Jul 2014
 
-- Co-founded a small company with a friend while at university. We built and sold a complete system for school computers: Linux machines provisioned over network boot, central file storage, filtered web access and classroom controls for teachers. I built the technology and my co-founder ran the business.
+- Co-founded a small company while at university and built its product: an automatically provisioned Linux system for school computers.
 
 ## Personal projects
 
-- **Xhive, 2024 – present:** a groove box for the iPad that I make techno with. A step sequencer drives its own synthesizers and effects, written in C++23 on CoreAudio and Metal, with custom firmware for two hardware MIDI controllers.
-- **endil, 2020 – 2021:** a small statically typed programming language and its compiler, written in Scala. It compiles to native code through LLVM, and its programs run bare-metal on a Raspberry Pi.
+- **Xhive, 2024 – present:** a groove box for the iPad that I make techno with, written in C++23 on CoreAudio and Metal.
+- **endil, 2020 – 2021:** a small statically typed programming language and compiler, written in Scala, that compiles to native code through LLVM and runs bare-metal on a Raspberry Pi.
 
 ## Education
 
@@ -93,7 +87,7 @@ University of Hannover, Computer Science, 2011 – 2014
 - **CI and build:** Bazel, Buildkite, BuildBuddy remote execution, Docker
 - **Infrastructure:** Kubernetes and GKE, Google Cloud, AWS, Linux, Envoy
 - **Data:** Postgres, Bigtable, BigQuery, Pub/Sub
-- **Version control:** GitHub Enterprise Server and Cloud, GitHub REST and GraphQL APIs, git and LFS protocols
+- **Version control:** GitHub Enterprise Server and Cloud, git and LFS
 
 ## Languages
 
