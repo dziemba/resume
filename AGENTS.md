@@ -21,6 +21,7 @@ Niko declared collection done on 2026-12-14 and asked for the first draft. The r
 - Every statement in `resume.md` must trace back to something in `info/`. If a claim rests only on an unverified dump file, list it in `info/open-questions.md` until Niko confirms it.
 - Decisions about what goes in, what gets cut and how things are worded are Niko's. Give a recommendation, then ask.
 - Output is markdown. `./render.py` renders it to `resume.html` and `Niko-Dziemba-Resume.pdf` (both gitignored; needs uv and Google Chrome). The script is simple on purpose; layout and styling get revisited later.
+- After every edit to `resume.md`, run `./render.py` and check that the PDF is still exactly two pages. If it runs over, fix it before committing.
 
 ## Recording new information
 
