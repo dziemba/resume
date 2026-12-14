@@ -15,14 +15,9 @@
 - Several bullets say "various" or "etc." without specifics (organization-wide technical changes, architecture consultations, security measures). Which concrete examples are worth naming?
 - Are there numbers Niko is comfortable stating (CI scale, number of services or repositories, performance gains, number of people mentored)?
 
-## ad2games
-
-- Niko confirmed "Senior Software Engineer" was the title. Claude's reading is that it applied from the start in 2014, with no earlier title; not yet explicitly confirmed.
-- Does the company need a one-line description for readers who do not know it?
-
 ## Sykus GbR
 
-- It stays on the resume, briefly. Enough detail for one or two accurate lines: what the product did, which technologies, location, and how it ended.
+- Optional, only if it helps the one or two lines: technologies beyond Linux and netboot, and how the company ended.
 
 ## Education
 
