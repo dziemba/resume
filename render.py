@@ -30,23 +30,38 @@ body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 9.5pt;
   line-height: 1.35;
-  color: #111;
+  color: #1a1a1a;
   margin: 0;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
-h1 { font-size: 22pt; margin: 0 0 2pt; }
+h1 { font-size: 22pt; letter-spacing: -0.015em; margin: 0 0 2pt; }
+/* Tagline and contact line under the name. */
+h1 + p { font-size: 10.5pt; }
+h1 + p + p { color: #555; }
 h2 {
-  font-size: 12pt;
+  font-size: 9pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #333;
   margin: 13pt 0 5pt;
   padding-bottom: 2pt;
-  border-bottom: 0.5pt solid #999;
+  border-bottom: 0.5pt solid #bbb;
 }
 h3 { font-size: 11pt; margin: 10pt 0 0; }
+/* Place and dates under a job title. */
+h3 + p { color: #555; margin-top: 1pt; }
 h2, h3, h3 + p { break-after: avoid; }
 /* A bold-only paragraph is a sub-heading: keep it with its first bullet. */
-p:has(> strong:only-child) { break-after: avoid; }
+p:has(> strong:only-child) { break-after: avoid; margin-top: 6pt; }
 p { margin: 4pt 0; }
 ul { margin: 4pt 0; padding-left: 14pt; }
 li { margin: 2pt 0; break-inside: avoid; }
+/* Avoid single words alone on the last line. */
+p, li { text-wrap: pretty; }
+li::marker { color: #999; }
 a { color: inherit; text-decoration: none; }
 @media screen {
   body { max-width: 178mm; margin: 0 auto; padding: 32px 16px; }
