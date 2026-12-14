@@ -3,9 +3,9 @@
 # requires-python = ">=3.11"
 # dependencies = ["markdown"]
 # ///
-"""Render resume.md to resume.pdf.
+"""Render resume.md to resume.html and resume.pdf.
 
-Converts the markdown to HTML, then prints it to PDF with headless Chrome.
+Converts the markdown to HTML, then prints that page to PDF with headless Chrome.
 Needs uv and Google Chrome. Run it as ./render.py
 """
 
@@ -20,7 +20,8 @@ import markdown
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "resume.md"
-OUTPUT = ROOT / "resume.pdf"
+HTML_OUTPUT = ROOT / "resume.html"
+PDF_OUTPUT = ROOT / "resume.pdf"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 CSS = """
@@ -45,6 +46,9 @@ p { margin: 4pt 0; }
 ul { margin: 4pt 0; padding-left: 14pt; }
 li { margin: 2pt 0; break-inside: avoid; }
 a { color: inherit; text-decoration: none; }
+@media screen {
+  body { max-width: 174mm; margin: 0 auto; padding: 32px 16px; }
+}
 """
 
 
@@ -57,16 +61,18 @@ def main() -> int:
     page = (
         "<!doctype html>\n"
         '<html lang="en"><head><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">'
         f"<title>{html.escape(title)}</title>"
         f"<style>{CSS}</style></head>"
         f"<body>{markdown.markdown(text)}</body></html>"
     )
 
+    HTML_OUTPUT.write_text(page, encoding="utf-8")
+    print(f"Wrote {HTML_OUTPUT.relative_to(ROOT)}")
+
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
-        html_file = tmp_dir / "resume.html"
         pdf_file = tmp_dir / "resume.pdf"
-        html_file.write_text(page, encoding="utf-8")
 
         result = subprocess.run(
             [
@@ -77,7 +83,7 @@ def main() -> int:
                 # Own profile, so a running Chrome does not swallow the request.
                 f"--user-data-dir={tmp_dir / 'profile'}",
                 f"--print-to-pdf={pdf_file}",
-                html_file.as_uri(),
+                HTML_OUTPUT.as_uri(),
             ],
             capture_output=True,
             text=True,
@@ -86,9 +92,9 @@ def main() -> int:
             print("Chrome did not produce a PDF:", file=sys.stderr)
             print(result.stderr, file=sys.stderr)
             return 1
-        shutil.move(pdf_file, OUTPUT)
+        shutil.move(pdf_file, PDF_OUTPUT)
 
-    print(f"Wrote {OUTPUT.relative_to(ROOT)}")
+    print(f"Wrote {PDF_OUTPUT.relative_to(ROOT)}")
     return 0
 
 
