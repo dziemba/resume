@@ -4,7 +4,7 @@
 
 - Date display: Niko joined on 31 January 2022, LinkedIn shows Feb 2022. Decide at writing time whether the resume says Jan 2022 or Feb 2022, and keep LinkedIn consistent.
 - Whether to mention the teams (Pipedream, HotSauce) at all, given the scope was officially cross-team. Claude recommends a single entry described by area.
-- Everything in the dump's "Numbers to check and sources" table and its "Open questions" list. Go through these with Niko before any figure is used.
+- The dump's "Numbers to check and sources" table, in progress. Done: RBE, target-determinator, blog post and component count (see "Verified with Niko" in `spotify.md`). Still to check: Buildkite migration progress, build identity rollout, backup-utils patch, Helios removal, the-pass rollout, PR counts.
 - Confidentiality: which internal names and details can appear on a public resume (system codenames such as Tingle, the-pass, t2bk; the GitHub Enterprise Cloud migration; the 2026-05-28 incident; 2027 plans; a named colleague)?
 - Which of the dump's accomplishments Niko considers the most important, and which he would rather leave out.
 - Languages: the dump lists Java as main and asks whether Go or TypeScript apply. The follow-ups file points to Go work (leak fixes in `tingle/ale`).
