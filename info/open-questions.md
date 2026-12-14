@@ -16,12 +16,12 @@
 - Niko confirmed "Senior Software Engineer" was the title. Claude's reading is that it applied from the start in 2014, with no earlier title; not yet explicitly confirmed.
 - Does the company need a one-line description for readers who do not know it?
 
-## Sykus GbR
+## Education and Sykus GbR (2011 - 2014)
 
-- Should it be on the resume? It was left off the 2021 version.
-- What was it: product, customers, how many co-founders, what happened to it?
-- What Niko did there as Lead Engineer, and with which technologies.
-- Location.
+- How to present these years. Niko did not graduate and is inclined to leave Sykus off. Claude will not write a degree that was not awarded; the options are to omit education entirely or to list the studies without a degree. Decision pending.
+- If Sykus is included: what the product did, which technologies, and what happened to the company.
+- If the studies are included: actual start and end dates.
+- What does LinkedIn currently show under Education? The resume and LinkedIn should agree.
 
 ## Outside work
 
