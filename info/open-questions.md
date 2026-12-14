@@ -18,9 +18,9 @@
 
 ## Education and Sykus GbR (2011 - 2014)
 
-- How to present these years. Niko did not graduate and is inclined to leave Sykus off. Claude will not write a degree that was not awarded; the options are to omit education entirely or to list the studies without a degree. Decision pending.
+- Sykus: include it in one or two lines, or leave it off? Niko is inclined to leave it off; Claude recommends keeping it.
 - If Sykus is included: what the product did, which technologies, and what happened to the company.
-- If the studies are included: actual start and end dates.
+- Actual start and end dates of the studies at the University of Hannover (the 2021 resume says 2011 - 2014).
 - What does LinkedIn currently show under Education? The resume and LinkedIn should agree.
 
 ## Outside work
