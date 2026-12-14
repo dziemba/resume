@@ -88,3 +88,24 @@ Facts below were confirmed or corrected by Niko directly. Where they differ from
 - It is being actively built now and has not shipped. Niko will give an update when there is more progress.
 - Reception: the proof of concept was well received by the team. The original "Spotify-owned Pull Requests" RFC was well received by the most senior technical leaders. Gravy itself has not been shared more widely yet because it is still being built.
 - AI framing, approved by Niko: saying it was built by directing AI agents is fine. Focus on execution speed and on the high level of verifiability by AI agents. His point: it is not slop because the target is very well defined (API compatibility with GitHub), and the add-on features are human-designed (those come later).
+
+### Monorepos on Buildkite — 2026-12-14
+
+- Client monorepo: moved to Buildkite recently, not by Niko. Do not credit him with it (this also covers dci2bk unless he says otherwise).
+- Data monorepo: started as a greenfield monorepo directly on GHEC-DR and Buildkite, built on the lessons from the backend monorepo. Niko: "it just stole its setup basically".
+
+### Buildkite platform — 2026-12-14
+
+- Niko built everything he opened PRs for (autoscaler, agent priority, GPU pools, artifact retention, queue metrics, per the follow-ups file).
+- Scale: 3 clusters, about 17k daily builds on Buildkite, 30k cores and 90 TiB RAM for agents in Kubernetes.
+- Not clear yet: whether the 30k cores / 90 TiB include the RBE capacity (14k cores / 50 TiB) or are separate from it.
+
+### Working with GitHub on the migration — 2026-12-14
+
+- The main contact with GitHub was Niko's engineering manager (David), not Niko.
+- Niko worked on the complex technical parts together with GitHub's Expert Services engineer (Patrick). Do not describe him as the main contact.
+
+### Smaller items from the follow-ups file — 2026-12-14
+
+- None of them matter much to Niko (Tingle V2 hackweek proof of concept, Cloud Spanner evaluation, approved programming languages ADR, scheduler database investigation, Go leak fixes).
+- The PR-view UI proof of concept feeds into the gravy work and may be worth a mention there.

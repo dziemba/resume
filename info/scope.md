@@ -8,3 +8,6 @@
 - Titles: Niko asked for consistency between "Staff Engineer" and "Staff Software Engineer" and said the difference does not matter (2026-12-14). Claude's pick: "Staff Engineer" for both SoundCloud and Spotify, matching LinkedIn. Senior roles stay "Senior Software Engineer", as on both LinkedIn and the 2021 resume.
 - Target employers: mostly tech, maybe finance/trading. No government. No visa needed (Niko, 2026-12-14). The resume itself stays general-purpose.
 - Location: based in Berlin, looking to relocate to Amsterdam in 2027 (Niko, 2026-12-14).
+- Internal names: describe internal systems by what they do, not by codename (Niko, 2026-12-14). Public products can be named.
+- Public facts: Spotify's moves to Buildkite and to GitHub Enterprise Cloud are public and can be mentioned (Niko, 2026-12-14).
+- PR counts: probably not on the resume (Niko, 2026-12-14).

@@ -1,0 +1,21 @@
+# Skills and languages
+
+Source: Niko, 2026-12-14.
+
+## Programming languages
+
+- Java: primary language at Spotify.
+- Go: "a bunch" at Spotify, and at earlier jobs.
+- Rust: the Envoy filters for the-pass are all Rust now, "a big chunk". There is no Lua any more; the dump's skills table is out of date on this.
+- Earlier jobs: Scala, Java, Go, Ruby, as on the 2021 resume.
+- Do not list YAML.
+
+## How Niko sees it
+
+- "I feel I'm mostly post-language, in both this timeline and my seniority. Anything backend/infra related I can pick up easily."
+- He has not written code by hand in the last year; it has all been done through AI agents. He would rather the resume not say that explicitly ("don't mention that explicitly maybe"). The gravy work is the place where directing AI agents is stated openly, with his approval.
+- He questions whether a long keyword list is needed, and is willing to compile one if it is useful.
+
+## Technologies
+
+The dump's skills table (`spotify-dump.md`) lists Buildkite, Bazel, BuildBuddy RBE, Tekton, Jenkins, Docker, Kubernetes/GKE, Google Cloud services, AWS S3, Puppet, GitHub Enterprise Server and Cloud, Envoy and cosign. Niko has not gone through it item by item; the only corrections so far are Rust instead of Lua, and no YAML.
