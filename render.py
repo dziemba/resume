@@ -7,6 +7,7 @@
 
 Converts the markdown to HTML, prints that page to PDF with headless Chrome,
 then repairs the text layer of the PDF (see repair_bold_spaces).
+Exits with an error unless the PDF has exactly two pages.
 Needs uv and Google Chrome. Run it as ./render.py
 """
 
@@ -27,6 +28,8 @@ HTML_OUTPUT = ROOT / "resume.html"
 # The PDF is the file that gets sent out, so it carries the name.
 PDF_OUTPUT = ROOT / "Niko-Dziemba-Resume.pdf"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+# The resume must fill exactly this many pages; the script fails otherwise.
+PAGES = 2
 
 CSS = """
 @page { size: A4; margin: 14mm 16mm; }
@@ -158,9 +161,17 @@ def main() -> int:
             return 1
         repaired_file = tmp_dir / "repaired.pdf"
         repaired = repair_bold_spaces(pdf_file, repaired_file)
+        pages = len(PdfReader(repaired_file).pages)
         shutil.move(repaired_file, PDF_OUTPUT)
 
     print(f"Wrote {PDF_OUTPUT.relative_to(ROOT)} ({repaired} font maps repaired)")
+    # The PDF is written either way, so an overflow can be looked at.
+    if pages != PAGES:
+        print(
+            f"{PDF_OUTPUT.name} has {pages} pages, it must have exactly {PAGES}.",
+            file=sys.stderr,
+        )
+        return 1
     return 0
 
 
