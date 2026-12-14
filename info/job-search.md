@@ -105,3 +105,7 @@ Niko asked how to train for system design interviews. Claude's advice, from gene
 - Reading: "Designing Data-Intensive Applications" (Kleppmann) for the fundamentals where his notes are thin (databases, replication, consensus); "System Design Interview" volumes 1 and 2 (Alex Xu) for the interview format.
 - Mock interviews: Claude as interviewer for the first rounds, then two or three with a person (a colleague who interviews at staff level, or a paid mock service).
 - Memorise a short list of numbers for estimates (requests per day to per second, sizes, typical latencies and throughput of a database node, a cache and a queue).
+
+### When to start applying — Claude's recommendation (2026-12-14)
+
+Niko asked whether to apply now or wait until January. Claude's recommendation: send applications in the first two weeks of January 2027, all within a few days of each other, and use the rest of December for interview practice, LinkedIn and contacting people for referrals. Reasons: he is not interview-ready yet (no hand-written code in a year), processes started now stall over the holidays, and applications sent together produce offers that can be compared. The exception is referral conversations, which can start now because they are informal and slow.
