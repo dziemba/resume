@@ -15,6 +15,19 @@ Most collection questions are answered. What is left is either optional or a dec
 
 Confirmed by Niko on 2026-12-14: one Spotify entry with no team names or codenames; the list of items left out (Helios removal, the GitLab evaluation, the security working groups and container signing, the 2022-2023 reliability work, the smaller 2026 services, PR counts); CI migration stays first in the Spotify entry; Sykus without the number of schools; tone "fine for now"; LinkedIn link added.
 
+## Third-review draft, waiting for Niko (2026-12-14)
+
+`resume.md` was redrafted after the third review (see `draft-review.md` and "Third review, numbered answers" in `spotify.md`). About 1,210 words, still two pages; the Spotify entry now runs two bullets onto page 2. Wording Claude chose and Niko has not yet approved:
+
+- "without a major outage" for his "no real outage".
+- "I am now building the production version with three engineers": he said "it's me + 3 engineers" and did not say he leads the group.
+- The monorepo shares (80% of backend work, 70% of data work, all client work) and the history rewrite (3 million commits to 200,000) are internal figures now on the resume.
+- History rewrite: not clear whether the "significant slowdown" came from the 3 million commits or from the rewrite. The "secondary rate limit stuff" is not in the draft until he says what was done.
+- "can rewrite expensive requests": still in the draft from the dump; Niko has not given an example.
+- SoundCloud is one entry, "Senior Software Engineer, then Staff Engineer", with the promotion month in the line under the heading and the two teams as sub-headings without dates, so the Jul 2018 team change is no longer shown. Dates were left off the sub-headings for the parser reason recorded in `draft-review.md`.
+- "Got GitHub to add an `api_host` setting" for his "I pushed github to build this".
+- `render.py` did not produce the named PDF in Claude's session (headless Chrome exits with an error after writing the file); the page count was checked on a PDF printed directly from `resume.html`.
+
 ## Gaps from the reviews that stay open (2026-12-14)
 
 Niko answered the first 20 questions of the second review on 2026-12-14; the answers are in `spotify.md` under "Answers to the second review". What they did not settle:
