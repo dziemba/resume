@@ -17,8 +17,12 @@ Sources: Niko (2026-12-14) and Claude's read of `~/dev/xhive` on 2026-12-14 (its
 - Custom firmware for two MIDI controllers: the Melbourne Instruments Roto-Control (RP2040 main board, about 4.9k lines, SysEx over USB MIDI) and the Midi Fighter Twister (about 1k lines). The docs describe how the Roto-Control's official firmware was read.
 - History: about 4,860 commits, all by Niko. About 1,070 from June 2024 to September 2026, then about 3,800 from October to mid-December 2026.
 
+## Confirmed by Niko — 2026-12-14
+
+- He wrote the code by hand from the start (June 2024) until recently; the commit history puts the change around October 2026. Since then everything is written by agents.
+- He has finished music with it and recorded a one-hour set. He has not performed with it yet.
+
 ## Open
 
 - Whether to include it, and how. Claude recommends a short entry; see `open-questions.md`.
-- How much was written by hand and when it moved to agents.
 - How deep Niko's own C++ is, since the resume should not imply more than he would want tested in an interview.
