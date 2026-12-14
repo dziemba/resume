@@ -8,7 +8,7 @@ Staff Engineer at Spotify · developer infrastructure (CI, build systems, versio
 
 ## About
 
-I work on developer infrastructure: the systems that build, test and store the code of a large engineering organization. At Spotify my areas are continuous integration, builds for large monorepos and the tooling around GitHub. I like to design a system and then build it.
+I work on developer infrastructure: the systems that build, test and store the code of a large engineering organization. At Spotify my areas are continuous integration, builds for large monorepos and the tooling around GitHub.
 
 ## Experience
 
