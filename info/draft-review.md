@@ -31,3 +31,5 @@ Claude's assessment of `resume.md` (the long first draft) from the point of view
 
 - "Why leave now?": he is moving to Amsterdam (see `preferences.md`).
 - The proxy bullet now mentions what its request data is used for.
+- Second review, 2026-12-14 (details in `spotify.md` and the other topic files). Now in the draft: why the CI migration happened, the team of six and the pull-request rollout, a before figure for remote execution (more than 20 minutes), two concrete uses of the proxy's data, about 3,000 engineers and 27,000 repositories near the top, years on the Spotify sub-sections, the LinkedIn link. Removed: the 1:1 line, "about half of 2,000 repositories", two vague SoundCloud bullets, and the claim that he created SoundCloud's CI system.
+- Points above that stay true: no measured before-and-after for the CI migration, no cost saving to claim, and the draft is still more than three pages.

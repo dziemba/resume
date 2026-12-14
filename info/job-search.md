@@ -76,3 +76,7 @@ Niko's minimum is 200k EUR liquid compensation. Rough sort from approximate pay 
 - Education: no degree. A direct question gets a direct no; "I left to run my company and then went into engineering full-time" is a good answer.
 - endil: inspired by the book "Crafting Interpreters"; ran on a physical Raspberry Pi.
 - Hands-on coding: he directs AI agents for all code now. Be ready for probing on this.
+- Interview language: Java, decided by Niko on 2026-12-14. C++ he is "okay with hand-written". Rust he can read but "never wrote much"; it is off the skills line and only named in the proxy bullet.
+- Skills line exposure (Claude's caution): Postgres and Bigtable are listed, and the only recorded work with them is the gravy proof of concept, which agents wrote under his direction. Expect questions on schema design or tuning.
+- SoundCloud promotion to Staff: no key project behind it ("just because I was good I guess"). Have a plain answer ready.
+- Cost: "cost was never really an issue, growth was more important". Useful if asked what the migrations saved.
