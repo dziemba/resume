@@ -109,3 +109,16 @@ Facts below were confirmed or corrected by Niko directly. Where they differ from
 
 - None of them matter much to Niko (Tingle V2 hackweek proof of concept, Cloud Spanner evaluation, approved programming languages ADR, scheduler database investigation, Go leak fixes).
 - The PR-view UI proof of concept feeds into the gravy work and may be worth a mention there.
+
+### Priorities and remaining dump items — 2026-12-14
+
+- Order of importance, proposed by Claude and confirmed by Niko: (1) leading the Tingle-to-Buildkite migration, (2) CI and remote builds for the monorepos, (3) the-pass, (4) gravy, (5) build identity without long-lived keys.
+- Most of the other dump items do not matter to Niko: the GitLab evaluation working group, the security working groups and container signing, the 2022-2023 Tingle reliability work, and most of the 2026 services.
+- taste-tester may be worth a mention. In Niko's words it is "a pull-through git + lfs cache that can also compute merge_shas for PRs - which github's API stopped delivering reliably". The dump describes it as an on-demand merge commit service imported into the monorepo and hardened to a tier 2 production service. Not known: whether Niko created it or took it over.
+- Mentoring: Niko had regular 1:1s with a few engineers "where we discussed various things"; nothing formal, and he is not sure it counts. The dump's "mentored a junior engineer weekly" is more specific than what he said. If mentioned, keep it to what he described.
+- Feedback docs and the other unchecked sources: ignore (Niko).
+
+### Capacity figures — 2026-12-14
+
+- The two sets of figures are separate: 30k cores and 90 TiB RAM for CI agents, and 14k cores and 50 TiB RAM for RBE workers.
+- About 2,000 repositories in total, of which about 50% have moved to Buildkite.

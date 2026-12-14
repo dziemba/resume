@@ -9,6 +9,8 @@ Source: Niko, 2026-12-14.
 - Rust: the Envoy filters for the-pass are all Rust now, "a big chunk". There is no Lua any more; the dump's skills table is out of date on this.
 - Earlier jobs: Scala, Java, Go, Ruby, as on the 2021 resume.
 - Do not list YAML.
+- C++: through the personal project Xhive (see `xhive.md`), not through employment.
+- Interview language: asked which language he would be comfortable being interviewed in with live coding, Niko said "probably java (or c++?)" (2026-12-14).
 
 ## How Niko sees it
 

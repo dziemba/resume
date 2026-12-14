@@ -1,0 +1,24 @@
+# Xhive (personal project)
+
+Sources: Niko (2026-12-14) and Claude's read of `~/dev/xhive` on 2026-12-14 (its `AGENTS.md`, folder layout, build targets and git history). Not on LinkedIn or the 2021 resume.
+
+## What Niko said
+
+- A hobby project. It will never be public or released, so he is not sure it is worth mentioning.
+- It gives him C++ / audio / real-time / low-level skills, so it may be worth including.
+
+## What the repository shows
+
+- Its own description: "A groove box for making techno: a step sequencer driving its own synths, whose tracks it renders as stems for Ableton. Built in C++23 on Apple's frameworks. All code is written by agents and reviewed by the author."
+- A personal instrument for one user, running on an iPad Air 13" (M2); the macOS build is for development and testing. Used in the studio and meant for playing sets on stage.
+- Audio through CoreAudio, drawing through Metal. The first commit (2024-06-14) is "Add JUCE"; the current description says Apple's frameworks.
+- DSP: 12 synth files and 18 effect files under `src/dsp/` (including a silence placeholder and an audio-input synth), some modeled on commercial processors. About 63k lines in `src/dsp`, 44k in `src/gui`, 176k in `src` overall, 224k in `tests`.
+- Testing and real-time discipline: about 5,200 test cases, builds with thread sanitizer and real-time sanitizer, benchmarks, profiling and soak tests, with a CPU budget set by the iPad.
+- Custom firmware for two MIDI controllers: the Melbourne Instruments Roto-Control (RP2040 main board, about 4.9k lines, SysEx over USB MIDI) and the Midi Fighter Twister (about 1k lines). The docs describe how the Roto-Control's official firmware was read.
+- History: about 4,860 commits, all by Niko. About 1,070 from June 2024 to September 2026, then about 3,800 from October to mid-December 2026.
+
+## Open
+
+- Whether to include it, and how. Claude recommends a short entry; see `open-questions.md`.
+- How much was written by hand and when it moved to agents.
+- How deep Niko's own C++ is, since the resume should not imply more than he would want tested in an interview.
