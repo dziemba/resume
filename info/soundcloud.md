@@ -34,3 +34,12 @@ Feb 2017 - Jun 2018 (LinkedIn). Berlin Metropolitan Area.
 - Designed, implemented and maintained several scalable real-time systems to fight spam and fraud across the platform
 - Implemented various security measures to prevent unauthorized account access (stolen accounts, brute force attacks etc.)
 - Collaborated with data scientists to productionize ML-models (Spark etc.)
+
+## Additional details
+
+Source: Niko, 2026-12-14.
+
+- August 2021 to January 2022: nothing notable beyond what the 2021 resume covers ("not really").
+- Self-hosted CI system: based on a GoCD server with self-managed agents. About 500 pipelines. Daily build count not known ("many"). About 150 engineers working full-time; Claude's reading is that this is the number of engineers the CI system served.
+- Automation framework for changes across repositories: mostly used to bump versions, change function/method calls and similar. In Niko's words, "basically just a search&replace wrapped in tooling that cloned repos and created PRs". He calls it "pretty basic for today's standard but back then people were impressed". Do not oversell it.
+- Anti-Abuse: Niko does not remember numbers. Agreed not to dig for them; describe this role qualitatively.

@@ -11,9 +11,8 @@
 
 ## SoundCloud
 
-- Did anything change between August 2021 and leaving in January 2022 (team, notable work)?
-- Several bullets say "various" or "etc." without specifics (organization-wide technical changes, architecture consultations, security measures). Which concrete examples are worth naming?
-- Are there numbers Niko is comfortable stating (CI scale, number of services or repositories, performance gains, number of people mentored)?
+- Optional: concrete examples behind "organization-wide technical changes" and "architecture consultations", if Niko wants those bullets kept.
+- Confirm the reading that about 150 engineers is the number of people the CI system served.
 
 ## Sykus GbR
 
