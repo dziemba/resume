@@ -84,7 +84,7 @@ Rights:
 Expat ruling:
 
 - Works with an EOR: the employer must be a Dutch payroll-tax withholding agent, and the EOR is one. Employer and employee apply jointly, so the EOR has to agree; get it into the contract. Apply within four months of the start date.
-- Conditions: recruited from abroad; lived more than 150 km from the Dutch border for more than 16 of the 24 months before the first working day (Berlin is far enough); salary above the threshold. Maximum five years.
+- Conditions: recruited from abroad; lived more than 150 km from the Dutch border for more than 16 of the 24 months before the first working day (Berlin is far enough); salary above the threshold. Maximum five years. Niko confirmed on 2026-12-14 that he has never lived in the Netherlands and has been in Berlin the whole time, so on these two points he qualifies and no earlier Dutch stay shortens the five years.
 - Rate: 27% tax-free for rulings starting from 1 January 2027 (it was 30%). Proposed 2027 salary threshold about EUR 50,436 taxable salary, before indexation; the final figure was not found. The allowance only applies up to a salary cap (EUR 262,000 in 2026, from Claude's memory, not verified).
 - The ruling does not move automatically to a new employer. A new application is needed, and the gap between jobs must be at most three months (from Claude's memory, not verified). This also applies if the company later opens a Dutch entity and takes him over from the EOR.
 
