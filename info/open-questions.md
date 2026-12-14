@@ -27,7 +27,7 @@ Niko answered the first 20 questions of the second review on 2026-12-14; the ans
 ## Settled on 2026-12-14, for reference
 
 - Repository counts: Niko asked whether exact numbers are needed or magnitude is enough. Claude's answer: magnitude is enough. The draft states 27,000 repositories in total and about 600 on GHEC-DR, and gives no share for the CI migration. The earlier "about 2,000 repositories, half on Buildkite" stays unused.
-- Sub-section years: Niko was unsure ("not sure I like these years, should we just remove them? but looks ok"). They stay for now. They come from the dump and he has not checked them; build security (2023 – 2024) is the least certain.
+- Sub-section years: removed from the resume on 2026-12-14 with Niko's "yes". Before that he was unsure ("not sure I like these years, should we just remove them? but looks ok"), and they came from the dump unchecked. The years are still listed in `spotify.md` if they are ever wanted back; build security (2023 – 2024) is the least certain.
 - BuildBuddy and GitHub Expert Services may be named ("yes fine").
 
 ## Follow-ups from Niko's preferences (2026-12-14)

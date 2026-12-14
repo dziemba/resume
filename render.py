@@ -1,15 +1,17 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["markdown"]
+# dependencies = ["markdown", "pypdf"]
 # ///
-"""Render resume.md to resume.html and resume.pdf.
+"""Render resume.md to resume.html and Niko-Dziemba-Resume.pdf.
 
-Converts the markdown to HTML, then prints that page to PDF with headless Chrome.
+Converts the markdown to HTML, prints that page to PDF with headless Chrome,
+then repairs the text layer of the PDF (see repair_bold_spaces).
 Needs uv and Google Chrome. Run it as ./render.py
 """
 
 import html
+import re
 import shutil
 import subprocess
 import sys
@@ -17,11 +19,13 @@ import tempfile
 from pathlib import Path
 
 import markdown
+from pypdf import PdfReader, PdfWriter
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "resume.md"
 HTML_OUTPUT = ROOT / "resume.html"
-PDF_OUTPUT = ROOT / "resume.pdf"
+# The PDF is the file that gets sent out, so it carries the name.
+PDF_OUTPUT = ROOT / "Niko-Dziemba-Resume.pdf"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 CSS = """
@@ -72,6 +76,34 @@ a { color: inherit; text-decoration: none; }
 """
 
 
+def repair_bold_spaces(source: Path, target: Path) -> int:
+    """Copy the PDF, making spaces in the text layer read as spaces.
+
+    For Helvetica Neue Bold, Chrome maps the space glyph to a line feed in the
+    font's ToUnicode map and corrects it with an ActualText span. Text extractors
+    that ignore the span (pdfminer, pypdf) then read every bold line one word per
+    line. No line feed is ever drawn as a glyph, so mapping it to a space is safe.
+    Nothing visible changes. Returns the number of font maps repaired.
+    """
+    writer = PdfWriter(clone_from=PdfReader(source))
+    repaired = 0
+    for page in writer.pages:
+        for font in page["/Resources"].get("/Font", {}).values():
+            to_unicode = font.get_object().get("/ToUnicode")
+            if to_unicode is None:
+                continue
+            to_unicode = to_unicode.get_object()
+            data = to_unicode.get_data()
+            fixed = re.sub(
+                rb"^(<[0-9A-Fa-f]{4}>) <000A>$", rb"\1 <0020>", data, flags=re.MULTILINE
+            )
+            if fixed != data:
+                to_unicode.set_data(fixed)
+                repaired += 1
+    writer.write(target)
+    return repaired
+
+
 def main() -> int:
     text = SOURCE.read_text(encoding="utf-8")
     title = next(
@@ -112,9 +144,11 @@ def main() -> int:
             print("Chrome did not produce a PDF:", file=sys.stderr)
             print(result.stderr, file=sys.stderr)
             return 1
-        shutil.move(pdf_file, PDF_OUTPUT)
+        repaired_file = tmp_dir / "repaired.pdf"
+        repaired = repair_bold_spaces(pdf_file, repaired_file)
+        shutil.move(repaired_file, PDF_OUTPUT)
 
-    print(f"Wrote {PDF_OUTPUT.relative_to(ROOT)}")
+    print(f"Wrote {PDF_OUTPUT.relative_to(ROOT)} ({repaired} font maps repaired)")
     return 0
 
 

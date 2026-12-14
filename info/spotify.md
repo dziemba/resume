@@ -220,6 +220,7 @@ Niko's answers to the numbered questions in `open-questions.md`, in his words wh
 - Fine to show on the resume ("all fine to share"): the two legacy CI systems, the 2027 plan for the remaining repositories, the app caught polling the pull request API, the `gh` CLI `api_host` setting, the team of six.
 - Decisions: Spotify start shown as Jan 2022; years on the Spotify sub-sections; the 1:1 line dropped.
 - Years on the sub-sections are Claude's, taken from the dump: CI migration 2023 – present, monorepo CI and RBE 2024 – 2026, GitHub platform 2023 – present, build security 2023 – 2024 (RFC dated September 2023 in the dump; Niko: "we did this in 2024 I believe? but not sure"). Niko has not checked them.
+- Removed from the resume on 2026-12-14: asked whether to drop the years from the four sub-headings (they are unverified, and a date range in a sub-heading can look like a separate job to parsing software), Niko said "yes". The sub-headings stay, without years.
 
 ## Repository counts — 2026-12-14
 

@@ -2,7 +2,7 @@
 
 Staff Engineer, developer infrastructure
 
-Berlin, Germany (relocating to Amsterdam in 2027) · EU citizen · niko@dziemba.com · [linkedin.com/in/niko-dziemba](https://www.linkedin.com/in/niko-dziemba/)
+Berlin, Germany (relocating to Amsterdam in 2027) · EU citizen · [niko@dziemba.com](mailto:niko@dziemba.com) · [linkedin.com/in/niko-dziemba](https://www.linkedin.com/in/niko-dziemba/)
 
 ## Summary
 
@@ -16,25 +16,25 @@ Berlin · Jan 2022 – present
 
 Part of the Platform organization, with a cross-team scope covering CI, build systems and version control for about 3,000 engineers and 27,000 repositories.
 
-**CI migration to Buildkite, 2023 – present**
+**CI migration to Buildkite**
 
 - Wrote the 2023 technical strategy for the CI platform, led the three-month evaluation that settled the build-or-buy decision, and led the migration from an in-house Jenkins-based system to Buildkite on Kubernetes, in a CI team of six engineers. The monorepos had priority, because the legacy system could not handle their size. The remaining repositories are planned to move in 2027.
 - Designed and built the compiler that translates existing build definitions into Buildkite pipelines. Switching is usually a one-line change, and we opened the pull requests ourselves, so the owning teams only had to approve and merge them.
 - Built much of the Buildkite agent platform on Kubernetes, including autoscaling, agent priority and GPU pools. Steps now run in parallel, where the legacy system gave each pipeline a single agent. The platform runs about 17,000 builds a day on three clusters with 30,000 cores and 90 TiB of memory.
 
-**Monorepo CI and remote build execution, 2024 – 2026**
+**Monorepo CI and remote build execution**
 
 - Designed and built CI for the Bazel backend monorepo, which now has about 3,000 components. After measuring that short-lived Kubernetes pods could not keep Bazel warm, moved to long-lived Buildkite agents with persistent Bazel servers and local SSD caches. All monorepo builds left the legacy system in January 2025.
 - Wrote the RFC for remote build execution and turned the monorepo team's hand-built BuildBuddy proof of concept into the production setup: self-hosted executors on GKE, after a comparison at list prices put a managed service at 2 to 10 times the cost. It runs on 14,000 cores and 50 TiB of memory. The Bazel build alone used to take more than 20 minutes on a single agent. Builds for small changes now take 3 to 5 minutes.
 
-**GitHub platform, 2023 – present**
+**GitHub platform**
 
 - Designed and built, mostly alone, the Envoy proxy that all of Spotify's GitHub traffic passes through, with filters written in Rust. It handles about 500 requests per second from about 3,000 people and several hundred integrations. It attributes every API request to its caller and can rewrite expensive requests, neither of which GitHub Enterprise Cloud offers. The request data made it easy to find and block an app that polled the pull request API every second.
 - Worked with GitHub's Expert Services engineer on the hardest technical parts of Spotify's move to GitHub Enterprise Cloud. The team has moved about 600 repositories so far, including the backend and data monorepos.
 - Wrote the RFC for Spotify-owned pull requests, since accepted, which moves pull request data and workflows off GitHub's rate-limited API. Proved it with a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, built within a week by directing AI coding agents against a target they could verify: GitHub's own responses. It held 10 times production load.
 - Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably.
 
-**Build security, 2023 – 2024**
+**Build security**
 
 - Designed and built most of the system that removed long-lived service account keys from CI. Builds in thousands of repositories now receive short-lived credentials, and no long-lived keys remain.
 
