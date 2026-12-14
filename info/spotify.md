@@ -304,3 +304,13 @@ Source: Claude's summary of issue 1097 in GitHub's private customer repository f
 - Options discussed: slowing or stopping the imports, grafting, or squashing each component into a single commit, which Niko called a last resort at the time. Imports were expected to take another one to two months. Niko also planned to check whether feature branches could be kept more up to date.
 - The issue was later linked from a GitHub proposal of July 2026 to squash the component imports. Claude has not read that proposal.
 - Claude's reading, not confirmed by Niko: this is the background to his "rewriting history … from 3mio to 200k commits (everything squashed) which caused significant slowdown", meaning the imported history caused the slowdown and the squash was the fix. It also explains the merge-commit cache (taste-tester), built "after GitHub's API stopped providing them reliably". Open: who did the squash and when, whether it happened as part of the move to GHEC-DR, and what it changed in numbers.
+
+## The history rewrite and the backend monorepo's move to GHEC-DR — 2026-12-14
+
+Source: Niko, after Claude's summary of the support issue above.
+
+- "I built a tool that rewrote the git history. this was then used to create a fresh repo (git only, no github metadata) that we pushed to ghec-dr. so the rewrite+ghec-dr migration was done at the same time. I built the spec for the tool and most of the implementation, the rest of the team tested it extensively and did the actual migration/runbook/coordination etc."
+- What it fixed: "merge time, local git operations super slow, git maintenance slow (also a concern on the github server side) etc. etc." No figures.
+- This confirms Claude's reading above: the imported history caused the slowdown and the squash was the fix. The date of the move is not recorded.
+- The data monorepo did not move; it started on GHEC-DR (see "Monorepos on Buildkite"). The resume bullet therefore names only the backend monorepo.
+- Not answered: whether the figure of about 58,000 commits in three days may be published. It is not in the draft. The secondary rate limits are still unexplained and not in the draft.
