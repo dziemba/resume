@@ -16,7 +16,7 @@ Berlin · Jan 2022 – present
 
 Part of the Platform organization, with a cross-team scope covering CI, build systems and version control for about 3,000 engineers.
 
-**CI migration to Buildkite**
+**CI migration to Buildkite, 2023 – present**
 
 Spotify ran two CI systems, one of them built in-house on top of Jenkins with its own job orchestration. Maintaining both was a lot of effort, and building our own CI system was not worth it, so we consolidated on Buildkite. Buildkite handles the orchestration, and we still host all agents and infrastructure ourselves.
 
@@ -25,37 +25,34 @@ Spotify ran two CI systems, one of them built in-house on top of Jenkins with it
 - Designed and built the compiler that translates existing build definitions into Buildkite pipelines. Switching is usually a one-line change and can be reverted, and most pipelines worked without further changes. We opened the pull requests ourselves, so the owning teams only had to approve and merge them.
 - Built much of the Buildkite agent platform on Kubernetes, including autoscaling, agent priority, GPU pools, artifact retention and queue metrics. The legacy system gave each pipeline a single agent. Steps now run in parallel on amd64 and ARM machines of different sizes. The platform runs about 17,000 builds a day on three clusters with 30,000 cores and 90 TiB of memory.
 
-**Monorepo CI and remote build execution**
+**Monorepo CI and remote build execution, 2024 – 2026**
 
 - Designed and built CI for the Bazel backend monorepo, which now has about 3,000 components. After measuring that short-lived Kubernetes pods could not keep Bazel warm, moved to long-lived Buildkite agents with persistent Bazel servers and local SSD caches. All monorepo builds left the legacy system in January 2025, and the data monorepo later started directly on the same setup.
 - Wrote the RFC for remote build execution and delivered it. The monorepo team had set up a proof-of-concept BuildBuddy cluster by hand, and I built the production version: self-hosted executors on GKE, after a comparison at list prices put a managed service at 2 to 10 times the cost. It runs for the backend and data monorepos on 14,000 cores and 50 TiB of memory. Before it, the Bazel build alone took more than 20 minutes on a single agent. Builds for small changes now take 3 to 5 minutes.
 
-**GitHub platform**
+**GitHub platform, 2023 – present**
 
 - Designed and built, mostly alone, the Envoy proxy that all of Spotify's GitHub traffic passes through, both to GitHub Enterprise Server and to GitHub Enterprise Cloud with data residency, which Spotify is moving to. It handles about 500 requests per second from about 3,000 people and several hundred integrations, including third-party services. It attributes every API request to its caller and can rewrite expensive requests, neither of which the cloud product offers. The request data shows what each integration does, which ones exceed rate limits, and which GitHub endpoints are slow or time out. It made it easy to find and block an app that polled the pull request API every second, and it shows who clones the monorepo in full instead of using the tooling that seeds clones from cached tarballs. The filters are written in Rust.
 - Moved developer tooling and services owned by other teams onto the proxy, and worked with GitHub's Expert Services engineer on the hardest technical parts of the move to GitHub Enterprise Cloud. GitHub added an `api_host` setting to its `gh` CLI after I pushed for it. The team has moved the backend and data monorepos and more than 100 other repositories so far.
 - Wrote the RFC for Spotify-owned pull requests, since accepted, which moves pull request data and workflows off GitHub's rate-limited API, and then proved it with a proof of concept: a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, so integrations can move by changing a base URL. Built it within a week by directing AI coding agents against a target they could verify, since every response can be compared with GitHub's own. It held 10 times production load on both Postgres and Bigtable, and GitHub's merge queue merged a pull request approved only through the new system. I am now building the production version with half of the team.
-- Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably. It runs as a production service and seeds its clones from the git tarball cache for the build agents, which I rewrote.
+- Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably. It runs as a production service and seeds its clones from the git tarball cache for the build agents, which I also wrote.
 - Built backup and restore for GitHub Enterprise Server to cloud storage, with monitoring and a recovery plan. Found a bug in GitHub's backup tooling that made restores repeat work, patched it and reported it to GitHub.
 
-**Build security**
+**Build security, 2023 – 2024**
 
 - Designed and built most of the system that removed long-lived service account keys from CI. Builds in thousands of repositories now receive short-lived credentials, and no long-lived keys remain.
 
-**Direction and mentoring**
+**Direction**
 
 - Wrote about 50 RFCs, design documents and strategy documents that set the direction for CI and version control.
-- Held regular 1:1s with two or three engineers at a time.
 
 ### SoundCloud — Staff Engineer, Backend Engineering Productivity
 
 Berlin · Oct 2020 – Jan 2022
 
-- Created and ran the self-hosted CI system: a GoCD server with self-managed agents on AWS and GCP, with about 500 pipelines serving about 150 engineers.
+- Ran the self-hosted CI system with my team: a GoCD server with self-managed agents on AWS and GCP, with about 500 pipelines used by about 150 engineers. We made its configuration fully declarative and improved the agent automation.
 - Designed, built and maintained internal Scala and Java libraries used by hundreds of services, covering HTTP and Protobuf RPC, DNS-based load balancing and monitoring adapters.
-- Coordinated technical changes across the engineering organization.
 - Wrote guidelines and runbooks and built automated reporting to find and reduce tech debt across all engineering teams.
-- Advised engineering teams on architecture and mentored other engineers.
 
 ### SoundCloud — Senior Software Engineer, Backend Engineering Productivity
 
@@ -81,14 +78,14 @@ Berlin · Aug 2014 – Jan 2017
 
 A small ad-tech startup that ran web advertising for computer games.
 
-- Built a high-performance ad server that handled thousands of requests per second with sub-millisecond latencies.
+- Built, mostly on my own, a real-time ad server in Go that handled thousands of requests per second with sub-millisecond latencies. It kept everything in memory and used simple machine learning models to decide which ad to serve.
 - Contributed to internal backend systems in Go and Ruby.
 
 ### Sykus GbR — Co-Founder and Lead Engineer
 
 Hannover · Jun 2011 – Jul 2014
 
-- Co-founded a small company with a friend while at university. We built and sold a complete system for school computers: Linux machines provisioned automatically over network boot, central file storage for students, filtered web access, and classroom controls for teachers such as locking screens.
+- Co-founded a small company with a friend while at university. We built and sold a complete system for school computers: Linux machines provisioned automatically over network boot, central file storage for students, filtered web access, and classroom controls for teachers such as locking screens. I built the technology and my co-founder ran the business.
 
 ## Personal projects
 
@@ -98,7 +95,6 @@ Hannover · Jun 2011 – Jul 2014
 
 - A groove box for the iPad that I make techno with: a step sequencer driving its own synthesizers and effects, written in C++23 on CoreAudio and Metal, with real-time audio inside the iPad's CPU budget.
 - Includes custom firmware for two hardware MIDI controllers.
-- Hand-written for the first two years. Since late 2026 I build it by directing AI coding agents, checked by about 5,000 automated tests, thread and real-time sanitizer builds, and benchmarks.
 - I have finished tracks with it and recorded a one-hour set.
 
 ### endil
@@ -113,7 +109,7 @@ University of Hannover, Computer Science, 2011 – 2014
 
 ## Skills
 
-- **Languages:** Java, Go, C++, Rust; earlier Scala and Ruby
+- **Languages:** Java, Go, C++; earlier Scala and Ruby
 - **Technologies:** Bazel, Buildkite, BuildBuddy, Kubernetes and GKE, Google Cloud, AWS, Envoy, GitHub Enterprise Server and Cloud, Docker
 
 ## Languages

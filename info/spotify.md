@@ -210,3 +210,13 @@ Niko's answers to the numbered questions in `open-questions.md`, in his words wh
 ### Hand-written code
 
 - Asked which note is right (no hand-written code in the last year, or Xhive hand-written until about October 2026), Niko answered: "does it matter? we're not including that anyway". Unresolved; the Xhive entry in the draft still says "Hand-written for the first two years".
+
+## More answers — 2026-12-14 (second review, second round)
+
+- CI team: the six engineers include Niko.
+- Git tarball cache: "let's just say I wrote it from scratch". The dump calls it a rewrite of an existing cache as a Java service. The draft says "which I also wrote", which holds either way.
+- Confirmed ("yes"): he moved other teams' tooling and services onto the proxy, and backup and restore came with monitoring and a recovery plan.
+- Open source: "nothing noteworthy (github-java-client is no longer open source and ugly anyway)".
+- Fine to show on the resume ("all fine to share"): the two legacy CI systems, the 2027 plan for the remaining repositories, the app caught polling the pull request API, the `gh` CLI `api_host` setting, the team of six.
+- Decisions: Spotify start shown as Jan 2022; years on the Spotify sub-sections; the 1:1 line dropped.
+- Years on the sub-sections are Claude's, taken from the dump: CI migration 2023 – present, monorepo CI and RBE 2024 – 2026, GitHub platform 2023 – present, build security 2023 – 2024 (RFC dated September 2023 in the dump; Niko: "we did this in 2024 I believe? but not sure"). Niko has not checked them.

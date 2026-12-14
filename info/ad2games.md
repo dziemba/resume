@@ -12,3 +12,7 @@ Niko was hired directly as a senior engineer, so the title applied from the firs
 
 - Implemented a high-performance ad-server that served thousands of req/s with sub-millisecond latencies
 - Contributed to various internal Golang/Ruby backend systems
+
+## Ad server details — 2026-12-14
+
+Source: Niko. "mostly me, golang, realtime serving of ads (everything in-memory, used some basic ML models to determine what to serve etc.)"

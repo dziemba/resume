@@ -21,3 +21,12 @@ Source: Niko, 2026-12-14.
 ## Technologies
 
 The dump's skills table (`spotify-dump.md`) lists Buildkite, Bazel, BuildBuddy RBE, Tekton, Jenkins, Docker, Kubernetes/GKE, Google Cloud services, AWS S3, Puppet, GitHub Enterprise Server and Cloud, Envoy and cosign. Niko has not gone through it item by item; the only corrections so far are Rust instead of Lua, and no YAML.
+
+## Language depth — 2026-12-14 (second review)
+
+Source: Niko.
+
+- Rust: "never wrote much rust myself but I can read it". Claude took Rust out of the languages line; it stays in the proxy bullet ("The filters are written in Rust").
+- C++: "i'm okay with hand-written".
+- Xhive controller firmware: not hand-written.
+- Niko asked for a numbered list of technology options to pick from for the skills section.

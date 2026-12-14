@@ -43,3 +43,11 @@ Source: Niko, 2026-12-14.
 - Self-hosted CI system: based on a GoCD server with self-managed agents. About 500 pipelines. Daily build count not known ("many"). About 150 engineers working full-time; Claude's reading is that this is the number of engineers the CI system served.
 - Automation framework for changes across repositories: mostly used to bump versions, change function/method calls and similar. In Niko's words, "basically just a search&replace wrapped in tooling that cloned repos and created PRs". He calls it "pretty basic for today's standard but back then people were impressed". Do not oversell it.
 - Anti-Abuse: Niko does not remember numbers. Agreed not to dig for them; describe this role qualitatively.
+
+## More details — 2026-12-14 (second review)
+
+Source: Niko.
+
+- Self-hosted CI system: he did not create it. "I think it was already there when I came and we just changed it to be fully declarative and with better agent automation." Done "together with a team". About 150 is the number of engineers at the company who used it. "I honestly don't remember much more". The 2021 resume's "Responsible for creating and maintaining" overstates this; do not say he created it.
+- Promotion to Staff in October 2020: "just because I was good I guess, there wasn't a key project". Nothing to add to the resume beyond the titles. Niko asked whether to make something up; Claude said no.
+- Examples for "coordinated organization-wide technical changes", "architecture consultations" and the JVM performance work: "can't remember". The first two bullets were cut from the draft for that reason; the JVM bullet stays qualitative.

@@ -26,3 +26,9 @@ Sources: Niko (2026-12-14) and Claude's read of `~/dev/xhive` on 2026-12-14 (its
 
 - Whether to include it, and how. Claude recommends a short entry; see `open-questions.md`.
 - How deep Niko's own C++ is, since the resume should not imply more than he would want tested in an interview.
+
+## Decisions — 2026-12-14 (second review)
+
+- Keep the entry (Niko: "yes").
+- The line about hand-writing and AI agents is deleted from the draft ("delete the line maybe"). The question of when hand-writing stopped is therefore moot for the resume.
+- The controller firmware was not hand-written.
