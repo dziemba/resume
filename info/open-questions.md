@@ -16,12 +16,17 @@
 - Niko confirmed "Senior Software Engineer" was the title. Claude's reading is that it applied from the start in 2014, with no earlier title; not yet explicitly confirmed.
 - Does the company need a one-line description for readers who do not know it?
 
-## Education and Sykus GbR (2011 - 2014)
+## Sykus GbR
 
-- Sykus: include it in one or two lines, or leave it off? Niko is inclined to leave it off; Claude recommends keeping it.
-- If Sykus is included: what the product did, which technologies, and what happened to the company.
-- Actual start and end dates of the studies at the University of Hannover (the 2021 resume says 2011 - 2014).
-- What does LinkedIn currently show under Education? The resume and LinkedIn should agree.
+- It stays on the resume, briefly. Enough detail for one or two accurate lines: what the product did, which technologies, location, and how it ended.
+
+## Education
+
+- Start and end months of the studies, if Niko wants months shown here too.
+
+## LinkedIn
+
+- Niko will update LinkedIn himself once the resume is done, so that it matches (education in particular). Not Claude's task.
 
 ## Outside work
 
