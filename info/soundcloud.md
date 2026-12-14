@@ -51,3 +51,12 @@ Source: Niko.
 - Self-hosted CI system: he did not create it. "I think it was already there when I came and we just changed it to be fully declarative and with better agent automation." Done "together with a team". About 150 is the number of engineers at the company who used it. "I honestly don't remember much more". The 2021 resume's "Responsible for creating and maintaining" overstates this; do not say he created it.
 - Promotion to Staff in October 2020: "just because I was good I guess, there wasn't a key project". Nothing to add to the resume beyond the titles. Niko asked whether to make something up; Claude said no.
 - Examples for "coordinated organization-wide technical changes", "architecture consultations" and the JVM performance work: "can't remember". The first two bullets were cut from the draft for that reason; the JVM bullet stays qualitative.
+
+## More details — 2026-12-14 (third review)
+
+Source: Niko.
+
+- Show SoundCloud under one heading with the three roles beneath it ("yes").
+- Productivity team while he was Staff: "me + 3 engs". Whether he was its technical lead was not answered.
+- Anti-Abuse: "all scala. signups + messages + comments."
+- The shared Scala and Java libraries: he was "one of several" authors.

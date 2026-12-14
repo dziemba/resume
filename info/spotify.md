@@ -233,3 +233,50 @@ Source: Niko, replying to the third review in `draft-review.md`.
 
 - Monorepos as the outcome: "the main blockers/bottlenecks were the monorepos, which are now on ghec-dr and buildkite. so that's a huge win, and we're just left with the long-tail." He proposes to "remove the repo count completely and just focus on monorepo outcomes". Claude's note: the section "the-pass and the move to GitHub Enterprise Cloud" above records the client monorepo's move to GHEC-DR as planned for January 2027; asked Niko which monorepos he means.
 - Solo work and enabling teams: "yes, I built a lot of stuff solo. I like that. but it doesn't go over well. I also like enabling teams in the right setting. so let's fudge the resume a bit in that direction but without lying."
+
+## Third review, numbered answers — 2026-12-14
+
+Source: Niko, answering Claude's 21 questions. Quotes are his. Where they differ from earlier sections, these take precedence.
+
+### Monorepos
+
+- Client monorepo: "still on ghes but fully on buildkite now". So all monorepos run on Buildkite; only the backend and data monorepos are on GHEC-DR. Niko asked whether the resume could "fudge that a little"; Claude's answer is that no fudging is needed, the resume states each fact separately.
+- Share of work in the monorepos: "80% backend work, 100% client work. 70% data work".
+
+### Team
+
+- CI migration, who did what: "can't remember tbh. I led the work and we all worked on various things, so even split. everybody did a little bit of everything".
+- Production version of Spotify-owned pull requests: "it's me + 3 engineers". He did not say in so many words that he leads the group.
+- Integrations moved onto the proxy: "100+ integrations, most of them 'for free' through the github-java-client my team owns, the rest one-by-one. I did the documentation and the PRs, teams just had to approve basically."
+
+### What was wrong with the legacy CI for the monorepos
+
+- "doing a huige bazel build on a single machine causes very slow build times, flakiness. also the old system didn't have a great log viewer, didn't support auto-scaling of agent pools and didn't have arm64 machines. it was fine for polyrepos but completely not fine for big monorepos. also we didn't have a proper identity/auth split for master vs PR etc. also another huge issue was the bazel workdir wasn't persistet across runs (we had a tarball thingy that copied state but it was super slow)".
+
+### Remote build execution
+
+- The 3 to 5 minutes for small changes includes tests: "incl tests due to fully paralallelization of builds+tests in RBE workers + fast agents with local SSDs and cross-job persistent bazel state and even keeping bazel servers running across jobs". The earlier "20min+" was the Bazel build step alone.
+
+### TeamCity
+
+- "teamcity is close, the main monorepo usecases are off it, now just some small longtail stuff". Not shut down yet.
+
+### the-pass
+
+- "Can rewrite expensive requests": Niko was not sure what Claude meant by the question. Asked again with an explanation.
+- The move to GHEC-DR was not transparent to users: "no we made the move explicit". Do not claim the proxy hid the move.
+- Carries all traffic since May 2026.
+- Outages: "no real outage due to (14)", where 14 is: "whole team oncall for it. it has thousands of unit+integration+regression tests that run in CI. rollout is slow/staged, with drains etc. no canary."
+- `gh` `api_host`: "allows people to use `gh` cli as normal but forces all api requests to go ghrough the specifyed host, which is our proxy endpoint".
+
+### Git caches
+
+- What they improved: "both. 500+ CI agents pulling a large monorepo on scale-up/redeploy breaks github and is super slow. even without load, a full clone takes 20min. pulling and extracting the tarball just 1min."
+
+### Hardest parts of the GHEC-DR move (with GitHub's Expert Services engineer)
+
+- "rewriting history of services-pilot (backend monorepo) from 3mio to 200k commits (everything squashed) which caused significant slowdown. also the secondary rate limit stuff". Not clear: whether the slowdown came from the 3 million commits or from the rewrite, and what was done about the secondary rate limits. "services-pilot" is an internal name.
+
+### Languages
+
+- The pipeline compiler, the build identity system and the merge-commit cache are "all java".
