@@ -85,7 +85,11 @@ def repair_bold_spaces(source: Path, target: Path) -> int:
     line. No line feed is ever drawn as a glyph, so mapping it to a space is safe.
     Nothing visible changes. Returns the number of font maps repaired.
     """
-    writer = PdfWriter(clone_from=PdfReader(source))
+    reader = PdfReader(source)
+    writer = PdfWriter(clone_from=reader)
+    # pypdf labels its output PDF 1.3 by default; keep the version Chrome wrote
+    # (1.4), which is what the tagged structure in the file needs.
+    writer.pdf_header = reader.pdf_header
     repaired = 0
     for page in writer.pages:
         for font in page["/Resources"].get("/Font", {}).values():

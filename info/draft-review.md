@@ -71,3 +71,15 @@ Claude's assessment, from inspecting `resume.pdf` with exiftool, pypdf, pdfminer
 - Fine as it is: single column, no tables, images or page headers; reading order matches `resume.md` in all four engines; standard section names; bullets carry no stray characters; the LinkedIn link holds the full URL.
 - Small, both done on 2026-12-14 at Niko's request ("and do the mailto, and the proper pdf name"): the email is now a `mailto:` link, and `render.py` writes `Niko-Dziemba-Resume.pdf` instead of `resume.pdf`. The file name is Claude's choice.
 - After these changes: all 24 bold runs and headings read whole in all four engines, no ligature characters, still two pages with the same page break.
+
+## Second PDF check for parsing software and AI tools (2026-12-14)
+
+Claude's assessment, after Niko asked whether the PDF is "100% ready" for automated parsers and AI tools. Checked `Niko-Dziemba-Resume.pdf` with pypdf, pdfminer, PyMuPDF, pdfium and pdf.js (new; it is what most browser-based tools use), plus a look at the rendered pages. Still no real applicant tracking system tested, so "100%" cannot be claimed.
+
+- Text layer: all 54 blocks of `resume.md` (headings, paragraphs, bullets) come out whole and in source order in all five engines, 1,007 words in and 1,007 out. The only non-ASCII characters are the middle dot, en dash and em dash. No ligatures, no letter-spaced headings read as single letters, no images, one column, both links intact, tagged PDF with language `en`.
+- Found and fixed: the repair step in `render.py` relabelled the file as PDF 1.3 (pypdf's default), although Chrome writes 1.4 and the tagged structure needs 1.4. Every engine read it anyway; a strict validator could have complained. `render.py` now keeps Chrome's version. No visible change.
+- Remaining risks, all about how a rule-based parser splits text into fields, none about reading the text:
+  - "Xhive, 2024 – present" and "endil, 2020 – 2021" are date ranges under Personal projects. Same kind of risk as the sub-section years removed earlier, but lower: they sit inside bullets under a heading that is not Experience. Claude's recommendation: leave them.
+  - "Company — Title, Team" on one line: a parser may put the team name into the title field or swap company and title. Cosmetic, and corrected by hand in the application form.
+  - No phone number (Niko's decision, `contact.md`) and no degree (`education.md`): those form fields stay empty and get filled in by hand.
+- The one test that would settle it: upload the PDF to a real application form (Workday, Greenhouse, Ashby, Lever) and look at what it pre-fills. That sends the resume to an outside service, so it is Niko's call.
