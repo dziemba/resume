@@ -103,7 +103,7 @@ Hannover · Jun 2011 – Jul 2014
 
 2020 – 2021
 
-- A small statically typed programming language and its compiler, written in Scala: lexer, parser, type checker, generics through specialization, and its own intermediate representation. It compiles to native code through LLVM and includes a bare-metal Raspberry Pi target.
+- A small statically typed programming language and its compiler, written in Scala: lexer, parser, type checker, generics through specialization, and its own intermediate representation. It compiles to native code through LLVM, and its programs run bare-metal on a Raspberry Pi.
 
 ## Education
 

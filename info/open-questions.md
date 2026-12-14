@@ -26,7 +26,7 @@ Choices Claude made in the draft, for Niko to confirm or change:
 - Left out: Helios removal, the GitLab evaluation, the security working groups and container signing, the 2022-2023 reliability work, the smaller 2026 services, PR counts.
 - Scale figures included (cores, memory, builds per day, requests per second, repository counts). These are non-public; Niko to confirm they can appear.
 - A summary paragraph and a skills section, both short.
-- endil added as a one-line personal project, written only from what the repository shows. See `endil.md` for what Niko still needs to confirm.
+- endil added as a one-line personal project. Niko confirmed it ran on a physical Raspberry Pi; the repository is private, so no link.
 
 ## To decide when writing
 

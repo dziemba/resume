@@ -1,6 +1,6 @@
 # endil (personal project)
 
-Sources: Niko pointed to `~/dev/endil` on 2026-12-14 and asked whether it is worth including. Everything below is Claude's read of that repository on the same day. Niko has not described the project in his own words yet.
+Sources: Niko pointed to `~/dev/endil` on 2026-12-14 and asked whether it is worth including. Everything below is Claude's read of that repository on the same day. Niko's own statements are under "Confirmed by Niko".
 
 ## What the repository shows
 
@@ -12,9 +12,9 @@ Sources: Niko pointed to `~/dev/endil` on 2026-12-14 and asked whether it is wor
 - History: 522 commits, all by Niko, from 2020-07-26 to 2021-01-03, mostly in August and December 2020. Most commit messages are "WIP". The README has only a title.
 - The local checkout was cloned on 2026-12-14 from `github.com:dziemba/endil`. Whether that repository is public is not known.
 
-## Open
+## Confirmed by Niko — 2026-12-14
 
-- Whether to include it. Claude recommends one short entry, ranked below Xhive and cut first if space gets tight. A first version is in the draft.
-- Did the Raspberry Pi program run on real hardware?
-- Why Niko built it, and whether it was connected to a course (the `cs140e-20win` path suggests Stanford's CS140E material).
-- Is the GitHub repository public, and should the resume link to it? Niko said earlier that no GitHub link goes on the resume.
+- The Raspberry Pi program ran on a physical Raspberry Pi, and it worked.
+- Motivation, in his words: he "always got excited at programming languages / compilers", and the book "Crafting Interpreters" inspired him to actually build one.
+- The GitHub repository is not public and will not be. No link.
+- Decision on including it: Claude recommended one short entry ranked below Xhive; Niko answered the follow-up questions without objecting. It is in the draft and is the first personal project to cut if space gets tight.
