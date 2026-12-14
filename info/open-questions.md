@@ -1,9 +1,5 @@
 # Open questions
 
-## Scope and format
-
-- Is there a length target (one page, two pages)?
-
 ## After August 2021
 
 - The 2021 resume ends with "Staff Software Engineer, SoundCloud, 2020 - Present". What has happened since: still at SoundCloud, title or team changes, other employers?
