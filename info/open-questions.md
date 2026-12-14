@@ -2,8 +2,13 @@
 
 ## Spotify
 
-- Team(s) and area(s) worked in, and any moves between them.
-- What the work involved. Niko wants to go through this extensively.
+- Start date: `spotify-dump.md` says "joined in late January 2022" and its draft bullet says "Jan 2022 to present". LinkedIn says Feb 2022, and SoundCloud runs to Jan 2022 on LinkedIn. Which is right?
+- Title on joining: Niko said he joined as a staff engineer, but the dump asks "When did your title become Staff Engineer?" and finds no promotion date. Confirm he was Staff Engineer from day one.
+- Pipedream to HotSauce: the dump's timeline shows Pipedream for 2022 - 2025 and HotSauce for 2026. When was the change, and was it a move to another team or a rename/reorg of the same one?
+- Everything in the dump's "Numbers to check and sources" table and its "Open questions" list. Go through these with Niko before any figure is used.
+- Confidentiality: which internal names and details can appear on a public resume (system codenames such as Tingle, the-pass, t2bk; the GitHub Enterprise Cloud migration; the 2026-05-28 incident; 2027 plans; a named colleague)?
+- Which of the dump's accomplishments Niko considers the most important, and which he would rather leave out.
+- Languages: the dump lists Java as main and asks whether Go or TypeScript apply.
 
 ## SoundCloud
 
