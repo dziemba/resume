@@ -32,12 +32,12 @@ The draft says what was built and at what scale, but rarely what changed as a re
 
 ## Second review: questions put to Niko (2026-12-14)
 
-Claude re-read `resume.md` against everything in `info/` and asked Niko the 30 questions below. The numbers match the ones used in the conversation, so an answer given by number can be resolved here. Remove each once answered.
+Claude re-read `resume.md` against everything in `info/` and asked Niko the 31 questions below. "CI migration" always means legacy CI to Buildkite; "GitHub migration" means GitHub Enterprise Server to GitHub Enterprise Cloud with data residency. The numbers match the ones used in the conversation, so an answer given by number can be resolved here. Remove each once answered.
 
 Possible errors and contradictions:
 
-1. Build-identity bullet says "thousands of repositories"; migration bullet says "roughly 2,000 repositories" in total. Both from Niko, and the 2,000 was from memory. Which holds, and can it be checked?
-2. "Along with all monorepos" credits the migration he led with the client monorepo, which he said was moved "not by Niko". Part of his migration or separate?
+1. Build-identity bullet says "thousands of repositories"; the CI migration bullet says "roughly 2,000 repositories" in total. Both from Niko, and the 2,000 was from memory. Which holds, and can it be checked?
+2. "Along with all monorepos" credits the CI migration he led with the client monorepo, which he said was moved "not by Niko". Part of the CI migration he led, or separate?
 3. "All of Spotify's GitHub traffic" through the proxy (summary and bullet). The dump mentions later RFCs to bring gh CLI, git and LFS traffic under it and a 2027 plan to capture 100% of internal integration traffic. Does git/LFS traffic go through it today? GHES traffic too, or only GHEC-DR?
 4. The draft's "pull-through cache for git and LFS that also computes merge commits" may merge two services from the dump: taste-tester ("imported" and hardened, July 2026) and buildkite-git-cacher (rewritten as a Java service). Niko said he created taste-tester from scratch. One thing or two, and created when?
 5. `skills.md` says no hand-written code in the last year; `xhive.md` says Xhive was hand-written until about October 2026. The line "Hand-written for the first two years" depends on which is right.
@@ -46,10 +46,10 @@ Possible errors and contradictions:
 
 Outcomes:
 
-8. Why Spotify left the legacy CI system, in a sentence.
+8. CI migration: why Spotify left the legacy CI system, in a sentence.
 9. Before and after on Buildkite: build time, queue time, flakiness, cost; and the rough share of pipelines that worked unchanged through the compiler.
 10. Share of all CI builds now on Buildkite, or builds per day still on the legacy system.
-11. When the migration proper started, the target date for shutting the legacy system down, and what holds up the remaining half.
+11. When the CI migration proper started, the target date for shutting the legacy system down, and what holds up the remaining half.
 12. RBE: what small-change builds took before the 3 to 5 minutes; whether CI-caused flakiness went away in production.
 13. Proxy: one or two concrete things its data or request rewriting made possible; reliability since the 2026-05-28 outage.
 14. Whether about 3,000 is also the number of engineers the CI platform serves.
@@ -57,10 +57,11 @@ Outcomes:
 
 Leadership:
 
-16. Migration: engineers on it, teams that had to move, and who drove adoption.
+16. CI migration: engineers on it, teams that had to move, and who drove adoption.
 17. Decisions the organization made on his recommendation (build-or-buy, self-hosted RBE, Spotify-owned pull requests) and who signed off.
 18. Interviewing, on-call or incident command, internal talks, open source (did any github-java-client work reach the public repository?).
 19. Gravy: both exit criteria met? Who builds the production version? Is the RFC formally accepted?
+31. GitHub migration: the draft reports its progress (both monorepos and 100+ repositories on the cloud instance) but never says what his role in it is beyond the proxy. Who leads it technically, and what did he do on "the hardest technical parts" with GitHub's Expert Services engineer?
 
 Older roles:
 
