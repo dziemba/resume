@@ -20,9 +20,9 @@ Note: LinkedIn currently shows Feb 2022. The resume says Jan 2022 (you joined on
 
 Staff Engineer in the Platform organization, working across teams on continuous integration (CI), build systems and version control for Spotify's engineers.
 
-- Set the technical direction for CI and led Spotify's move from an in-house system to Buildkite, running on Kubernetes.
-- Built the build and test infrastructure for Spotify's largest codebases, its Bazel monorepos, which made builds several times faster.
-- Built the gateway that every request from Spotify's engineers and tools to GitHub passes through. It shows who uses GitHub and how, and keeps a single misbehaving tool from slowing it down for everyone.
+- CI: set the technical direction and led Spotify's move from an in-house system to Buildkite.
+- Builds: built the build and test infrastructure for Spotify's largest codebases, its Bazel monorepos.
+- GitHub: built the systems that sit between Spotify's engineers and GitHub, and worked on the move to GitHub Enterprise Cloud.
 
 ### SoundCloud — Staff Engineer
 
