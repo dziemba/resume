@@ -6,5 +6,7 @@ Source: `~/Dropbox/Privat/Resume Niko Dziemba Aug 2021.pdf` (resume dated August
 
 2014 - 2017
 
+Niko confirmed on 2026-12-14 that "Senior Software Engineer" was the title there.
+
 - Implemented a high-performance ad-server that served thousands of req/s with sub-millisecond latencies
 - Contributed to various internal Golang/Ruby backend systems
