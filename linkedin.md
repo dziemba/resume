@@ -8,7 +8,7 @@ Staff Engineer at Spotify · developer infrastructure (CI, build systems, versio
 
 ## About
 
-I work on developer infrastructure: continuous integration, build systems and version control. At Spotify I work on the CI platform, builds for the Bazel monorepos and the systems around GitHub. I usually write the design and then build the core of the system.
+I build the infrastructure that engineers use to ship code: the systems that build and test every change, and the ones that store the code and handle reviews. At Spotify that means continuous integration, builds for very large codebases and everything around GitHub. I usually write the design and then build the core of the system.
 
 ## Experience
 
@@ -18,41 +18,41 @@ Jan 2022 – Present · Berlin, Germany
 
 Note: LinkedIn currently shows Feb 2022. The resume says Jan 2022 (you joined on 31 January). Change LinkedIn to Jan 2022 so that the two match.
 
-Staff Engineer in the Platform organization, working across teams on CI, build systems and version control.
+Staff Engineer in the Platform organization, working across teams on continuous integration (CI), build systems and version control for Spotify's engineers.
 
-- Set the technical direction for CI and led the migration to Buildkite on Kubernetes.
-- Built CI and remote build execution for the Bazel monorepos.
-- Built the Envoy proxy that Spotify's GitHub traffic runs through.
+- Set the technical direction for CI and led Spotify's move from an in-house system to Buildkite, running on Kubernetes.
+- Built the build and test infrastructure for Spotify's largest codebases, its Bazel monorepos, which made builds several times faster.
+- Built the gateway that every request from Spotify's engineers and tools to GitHub passes through. It shows who uses GitHub and how, and keeps a single misbehaving tool from slowing it down for everyone.
 
 ### SoundCloud — Staff Engineer
 
 Oct 2020 – Jan 2022 · Berlin, Germany
 
-Backend Engineering Productivity. Ran the self-hosted CI system with my team and worked on the internal Scala and Java libraries used by backend services.
+Backend Engineering Productivity. Ran the company's CI system with my team, and was one of the authors of the Scala and Java libraries that its backend services are built on.
 
 ### SoundCloud — Senior Software Engineer
 
 Jul 2018 – Sep 2020 · Berlin, Germany
 
-Backend Engineering Productivity. Performance work on JVM backend services, and tooling for making changes across many repositories.
+Backend Engineering Productivity. Made critical backend services faster, and built tooling that rolled out a code change across hundreds of repositories automatically.
 
 ### SoundCloud — Senior Software Engineer
 
 Feb 2017 – Jun 2018 · Berlin, Germany
 
-Anti-Abuse. Real-time systems in Scala against spam, fraud and account takeover.
+Anti-Abuse. Built real-time systems that fight spam and fraud on the platform and protect accounts from being taken over.
 
 ### ad2games — Senior Software Engineer
 
 Aug 2014 – Jan 2017 · Berlin, Germany
 
-Built a real-time ad server in Go.
+Built the company's ad server in Go, which decided in under a millisecond which ad to show.
 
 ### Sykus GbR — Co-Founder and Lead Engineer
 
 Jun 2011 – Jul 2014 · Hannover, Germany
 
-Co-founded a small company while at university and built its product, a Linux system for school computers.
+Co-founded a small company while at university and built its product: a Linux system for school computers that sets itself up automatically.
 
 ## Education
 
