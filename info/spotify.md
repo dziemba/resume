@@ -66,3 +66,25 @@ Facts below were confirmed or corrected by Niko directly. Where they differ from
 - The backup and restore system is still in use.
 - Niko does not know whether GitHub fixed the backup-utils bug upstream. Do not claim an upstream fix.
 - Niko is not sure about the numbers (patch "about 25% faster"; full restore 149 to 108 minutes) or how they relate. They come from his June 2023 internal write-up, not from memory. If a figure is used at all, keep it rough (restores about a quarter faster) and confirm with Niko first.
+
+### the-pass and the move to GitHub Enterprise Cloud — 2026-12-14
+
+- Spotify is actively moving from GHES to GitHub Enterprise Cloud with data residency (GHEC-DR). Not finished.
+- Already on GHEC-DR: the data monorepo, the backend monorepo, and more than a hundred polyrepos ("hundred+").
+- Planned: the client monorepo in January 2027, then the rest of the polyrepos, and eventually shutting down GHES. These are plans, not done.
+- All traffic goes through the-pass: humans, internal integrations and external integrations (for example third-party SaaS).
+- Scale: about 500 requests per second, about 3k human users, "many hundreds" of integrations/apps.
+- Niko built it mostly alone; the team helped with smaller things around it.
+
+### Removing Helios — 2026-12-14
+
+- The dump's account is accurate, including 2 weeks against a planned month.
+- Afterwards the build agents ran on plain systemd-docker-run with the existing Puppet setup.
+- Niko: "a smaller win and not really technically interesting". Candidate for cutting.
+
+### Gravy — 2026-12-14
+
+- The proof of concept "worked as expected". Claude's reading: this includes the two exit criteria the gravy file leaves unreported (99% API parity, and a fully gravy-owned pull request).
+- It is being actively built now and has not shipped. Niko will give an update when there is more progress.
+- Reception: the proof of concept was well received by the team. The original "Spotify-owned Pull Requests" RFC was well received by the most senior technical leaders. Gravy itself has not been shared more widely yet because it is still being built.
+- AI framing, approved by Niko: saying it was built by directing AI agents is fine. Focus on execution speed and on the high level of verifiability by AI agents. His point: it is not slop because the target is very well defined (API compatibility with GitHub), and the add-on features are human-designed (those come later).
