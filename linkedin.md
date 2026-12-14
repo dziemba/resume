@@ -1,0 +1,80 @@
+# LinkedIn profile text
+
+A short, understated version of `resume.md` for Niko to paste into LinkedIn. Requested by Niko on 2026-12-14. It is public, so it carries no internal figures and nothing that is not already public or on the resume. Titles, dates and education match `resume.md`. Lines starting with "Note" are for Niko and are not profile text.
+
+## Headline
+
+Staff Engineer at Spotify · developer infrastructure (CI, build systems, version control)
+
+## About
+
+I work on developer infrastructure: continuous integration, build systems and version control. At Spotify I work on the CI platform, builds for the Bazel monorepos and the systems around GitHub. I usually write the design and then build the core of the system.
+
+## Experience
+
+### Spotify — Staff Engineer
+
+Jan 2022 – Present · Berlin, Germany
+
+Note: LinkedIn currently shows Feb 2022. The resume says Jan 2022 (you joined on 31 January). Change LinkedIn to Jan 2022 so that the two match.
+
+Staff Engineer in the Platform organization, working across teams on CI, build systems and version control.
+
+- Set the technical direction for CI and led the migration to Buildkite on Kubernetes.
+- Built CI and remote build execution for the Bazel monorepos.
+- Built the Envoy proxy that Spotify's GitHub traffic runs through.
+
+### SoundCloud — Staff Engineer
+
+Oct 2020 – Jan 2022 · Berlin, Germany
+
+Backend Engineering Productivity. Ran the self-hosted CI system with my team and worked on the internal Scala and Java libraries used by backend services.
+
+### SoundCloud — Senior Software Engineer
+
+Jul 2018 – Sep 2020 · Berlin, Germany
+
+Backend Engineering Productivity. Performance work on JVM backend services, and tooling for making changes across many repositories.
+
+### SoundCloud — Senior Software Engineer
+
+Feb 2017 – Jun 2018 · Berlin, Germany
+
+Anti-Abuse. Real-time systems in Scala against spam, fraud and account takeover.
+
+### ad2games — Senior Software Engineer
+
+Aug 2014 – Jan 2017 · Berlin, Germany
+
+Built a real-time ad server in Go.
+
+### Sykus GbR — Co-Founder and Lead Engineer
+
+Jun 2011 – Jul 2014 · Hannover, Germany
+
+Co-founded a small company while at university and built its product, a Linux system for school computers.
+
+## Education
+
+University of Hannover · Computer Science · 2011 – 2014
+
+Note: leave the degree field empty. If LinkedIn currently shows a degree there, remove it.
+
+## Skills
+
+Continuous Integration, Build Systems, Developer Infrastructure, Bazel, Buildkite, Remote Build Execution, Kubernetes, Google Kubernetes Engine (GKE), Google Cloud Platform, Amazon Web Services (AWS), Docker, Linux, Envoy, Git, GitHub Enterprise, Java, Go, C++, Scala, Ruby, PostgreSQL, Bigtable, BigQuery, Pub/Sub
+
+Note: these are the terms from the resume's skills section, in the spelling LinkedIn's skill list is likely to offer. LinkedIn lets you pin a few to the top; pin Bazel, Kubernetes and Continuous Integration, or whichever the role you want most asks for.
+
+## Languages
+
+German (native), English (full professional)
+
+Note: LinkedIn has fixed levels. "Full professional" is the closest to the resume's "near-native"; "native or bilingual" would overstate it.
+
+## Left out on purpose
+
+- Personal projects (Xhive, endil).
+- The work with AI coding agents.
+- All figures: engineers, builds per day, cores, commits, shares of work.
+- Any mention of Amsterdam or of looking for a job. Use the "open to work" setting in its recruiters-only mode with Amsterdam as the location instead. LinkedIn tries to hide that from recruiters at your own company but does not guarantee it.

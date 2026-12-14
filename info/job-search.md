@@ -109,3 +109,7 @@ Niko asked how to train for system design interviews. Claude's advice, from gene
 ### When to start applying — Claude's recommendation (2026-12-14)
 
 Niko asked whether to apply now or wait until January. Claude's recommendation: send applications in the first two weeks of January 2027, all within a few days of each other, and use the rest of December for interview practice, LinkedIn and contacting people for referrals. Reasons: he is not interview-ready yet (no hand-written code in a year), processes started now stall over the holidays, and applications sent together produce offers that can be compared. The exception is referral conversations, which can start now because they are informal and slow.
+
+### LinkedIn version — 2026-12-14
+
+Niko asked whether to make a slimmed-down, "understated" version for LinkedIn. Claude recommended yes: the profile is public (colleagues, manager, vendors), a profile full of results announces a job search, and its job is to be found by keyword and to match the resume on titles, dates and education. Niko approved the tone of a sample ("tone is right, write linkedin.md"). The text is in `linkedin.md` at the repo root. Found while writing: LinkedIn shows the Spotify start as Feb 2022, the resume says Jan 2022; Claude recommends changing LinkedIn.
