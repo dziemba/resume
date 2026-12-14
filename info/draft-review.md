@@ -84,3 +84,19 @@ Claude's assessment, after Niko asked whether the PDF is "100% ready" for automa
   - No phone number (Niko's decision, `contact.md`) and no degree (`education.md`): those form fields stay empty and get filled in by hand.
 - The one test that would settle it: upload the PDF to a real application form (Workday, Greenhouse, Ashby, Lever) and look at what it pre-fills. That sends the resume to an outside service, so it is Niko's call.
 - Creator metadata, 2026-12-14: Niko asked "should we also strip the chrome UA in the creator line then?", reopening his earlier "leave it". Claude's recommendation was yes, and it is done: `render.py` now drops the Creator entry (the headless Chrome user-agent string). No parser reads it, so this is tidiness, not a parsing fix. Remaining metadata: Title "Niko Dziemba", Producer "Skia/PDF m159" (the same as any PDF saved from Chrome), the two dates, language `en`. Text extraction rechecked afterwards, unchanged.
+
+## Fourth review, after the third-review redraft (2026-12-14)
+
+Claude's assessment of `Niko-Dziemba-Resume.pdf` as rendered at 14:34 (checked: every block of `resume.md` is in the PDF, two pages). Opinions, not facts from Niko.
+
+Fixed since the third review: the repository arithmetic, decisions phrased as paperwork, the missing before-and-after, proxy reliability, the vague Expert Services bullet, the hidden SoundCloud promotion, Java missing from the Spotify entry, the solo-builder impression.
+
+What stands out now:
+
+1. Density. Page 1 is nine Spotify bullets of three to five lines with no white space, and the entry runs onto page 2. A recruiter skimming sees a grey block; the good numbers sit mid-paragraph.
+2. The top of the page has no number. The summary and the scope line both list "CI, build systems and version control" within six lines, and neither carries a result.
+3. "they hold about 80% of backend work" is awkward; say where development happens.
+4. "GitHub platform" is now the longest and strongest section, still third and under a bland heading.
+5. "Relocating to Amsterdam in 2027" gives no month; an Amsterdam recruiter wants to know how soon.
+6. SoundCloud is still activity without results. Facts are not available; acceptable at five years back.
+7. Unchanged and not fixable on the page: no degree, Staff title since 2020, no public work. Interview exposures: AI-directed coding, Postgres and Bigtable on the skills line, Rust in the proxy bullet.
