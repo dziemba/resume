@@ -16,6 +16,18 @@ Choices Claude made in the draft, not yet commented on by Niko:
 - A summary paragraph and a skills section, both short.
 - endil added as a one-line personal project. Niko confirmed it ran on a physical Raspberry Pi; the repository is private, so no link.
 
+## Gaps found in Claude's review of the first draft (2026-12-14)
+
+The draft says what was built and at what scale, but rarely what changed as a result. Facts that would close the gaps:
+
+- Before and after for the CI migration: build times, queue times, reliability, cost, or anything else measured on the legacy system versus Buildkite.
+- Share of builds or engineers now on Buildkite. If the monorepos carry most of the activity, "about half of 2,000 repositories" undersells it.
+- How many engineers the CI and GitHub platforms serve in total.
+- Any cost figure: CI spend, or what self-hosting RBE saved.
+- Leadership facts: how many engineers worked on the migration under Niko's technical lead, how many teams had to adopt it, and decisions he got the organization to make.
+- Reliability of the proxy: availability target or record.
+- Whether to show how his scope grew from 2022 to 2026, which the grouping by area currently hides.
+
 ## To decide when writing
 
 - Spotify dates: Niko joined on 31 January 2022, LinkedIn shows Feb 2022. Pick one and keep LinkedIn consistent.
