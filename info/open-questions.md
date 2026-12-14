@@ -30,6 +30,13 @@ The draft says what was built and at what scale, but rarely what changed as a re
 - Reliability of the proxy: availability target or record.
 - Whether to show how his scope grew from 2022 to 2026, which the grouping by area currently hides.
 
+## Follow-ups from Niko's preferences (2026-12-14)
+
+- Proxy analytics: what was the request data from the proxy used for afterwards (reports, decisions, problems found)? He named this as a highlight, and the draft does not mention it.
+- Mentoring line: Niko dislikes hand-holding junior engineers. Claude recommends dropping the 1:1 line from the Spotify entry.
+- Order: Claude recommends moving the proxy higher in the Spotify entry, since it is his favourite work and the kind he wants more of.
+- "Why are you leaving?" has a simple answer for interviews: the move to Amsterdam.
+
 ## To decide when writing
 
 - Spotify dates: Niko joined on 31 January 2022, LinkedIn shows Feb 2022. Pick one and keep LinkedIn consistent.
