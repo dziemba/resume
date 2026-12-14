@@ -33,6 +33,9 @@ body {
   color: #1a1a1a;
   margin: 0;
   font-kerning: normal;
+  /* No fi/ff/fl ligatures: Chrome writes them to the PDF text layer as single
+     ligature characters, which breaks search and ATS keyword matching. */
+  font-variant-ligatures: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
