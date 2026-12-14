@@ -4,8 +4,10 @@ Most collection questions are answered. What is left is either optional or a dec
 
 ## Draft status
 
-- `resume.md` is still the long first draft (about 1,550 words, more than three pages).
-- Claude proposed cutting it to about two pages in Niko's confirmed priority order: fold strategy and evaluation into the migration bullet, merge the proxy bullets, shorten gravy, combine RFCs and mentoring, and drop backup and restore, the pull-through git cache and the vaguest SoundCloud bullets. Niko said on 2026-12-14 to leave the cut for now and do it later. Do not cut until he asks.
+- `resume.md` was cut on 2026-12-14 at Niko's request, from 1,589 to about 1,200 words. Claude's target is two pages, roughly 900 to 1,000 words, so about 200 words are still to go. The long version is in git history (commit 781f617).
+- What the cut did: shortened the summary; folded strategy and evaluation into the migration bullet; shortened the proxy bullets (dropped the `gh` `api_host` setting and the monorepo-clone example); shortened Spotify-owned pull requests (dropped Postgres/Bigtable and the merge queue detail); dropped backup and restore; dropped five SoundCloud bullets (tech-debt guidelines, core backend services, the engineering CLI, Docker base images, agent automation); dropped the ad2games "contributed to internal backend systems" bullet; shortened Sykus and the personal projects (dropped the finished tracks and one-hour set).
+- Niko on 2026-12-14: "I like the git cache, keep that for now." The pull-through git cache bullet stays.
+- Still to decide: where the remaining 200 words come from.
 - Dump-based claims: confirmed by Niko as "all correct" (see `spotify.md`).
 - Scale figures: approved by Niko.
 
