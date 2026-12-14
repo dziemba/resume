@@ -19,3 +19,8 @@ Joined on 31 January 2022 (Niko, 2026-12-14). LinkedIn shows Feb 2022 - Present.
 - It contains internal names (systems, teams, a colleague, planning terms) and internal details such as an incident and future plans. What can be named on a public resume is an open question.
 - Its last section quotes Spotify's internal Staff Engineer expectations. That is reference material for framing, not resume content.
 - Do not edit the dump itself. Verified facts get recorded in this file.
+
+Two companion files from the same source, also copied unedited on 2026-12-14 and to be treated the same way:
+
+- `spotify-dump-follow-ups.md` (from `~/Downloads/what-i-did-at-spotify-follow-ups.md`): work found during the research but missing from the main dump, each with a confidence level for Niko's role, plus a list of sources that were never checked (incidents, feedback docs, slide decks, co-written docs). Many items are low confidence.
+- `spotify-dump-gravy.md` (from `~/Downloads/what-i-did-at-spotify-gravy.md`): the gravy proof of concept for "RFC: Spotify-owned Pull Requests" (December 2026), run by Niko as one engineer directing AI coding agents. Has its own "Numbers to check" section; note in particular that the code volume was produced by agents under his direction.

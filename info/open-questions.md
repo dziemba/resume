@@ -7,7 +7,10 @@
 - Everything in the dump's "Numbers to check and sources" table and its "Open questions" list. Go through these with Niko before any figure is used.
 - Confidentiality: which internal names and details can appear on a public resume (system codenames such as Tingle, the-pass, t2bk; the GitHub Enterprise Cloud migration; the 2026-05-28 incident; 2027 plans; a named colleague)?
 - Which of the dump's accomplishments Niko considers the most important, and which he would rather leave out.
-- Languages: the dump lists Java as main and asks whether Go or TypeScript apply.
+- Languages: the dump lists Java as main and asks whether Go or TypeScript apply. The follow-ups file points to Go work (leak fixes in `tingle/ale`).
+- Follow-ups file: which of the listed items are real, were Niko's work, and are worth including (data monorepo onto Buildkite, dci2bk, Buildkite platform features, GitHub technical contact during the migration, PR-view proof of concept, and the rest)?
+- Follow-ups file, unchecked sources: is it worth Niko going back for incidents he led, feedback docs, decks and co-written docs?
+- Gravy: did P1 (99% API parity) and P7 (a fully gravy-owned PR) meet their exit criteria? What happens with it next? How should the AI-agent-directed nature of the work be described?
 
 ## SoundCloud
 
