@@ -30,6 +30,7 @@ New facts still come up while writing. When they do:
 - Keep Niko's own wording and details. Raw and complete is better than polished here; editing happens in the writing phase.
 - Note where each fact came from when it is not Niko directly (an old CV, LinkedIn, a repo, a public page).
 - Track gaps and unanswered questions in `info/open-questions.md`, and remove them once they are answered.
+- Advice and research that came up in conversation (market assessment, target companies, draft reviews) also gets written down, in `info/job-search.md` and `info/draft-review.md`, marked as Claude's assessment.
 
 ## Ask, don't guess
 
@@ -41,6 +42,8 @@ If anything is even slightly unclear, ask Niko before writing it down or acting 
 - how to phrase or weigh something when more than one reading is plausible
 
 Never invent or round up a fact, and never fill a gap with something that merely sounds likely. If a detail is missing, leave it out and add it to the open questions.
+
+When asking, give each question enough context to be answered without looking anything up: say what the source claims, then exactly what you need to know. Niko asked for this on 2026-12-14 after a round of two-word questions ("I don't remember everything from just 2 words").
 
 ## Writing style
 
