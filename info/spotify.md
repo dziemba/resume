@@ -288,3 +288,19 @@ Source: Niko, asked for an example of "can rewrite expensive requests".
 - "for now the proxy just logs and blocks certain things. but it would enable us to put caches etc in there easily (this is planned with the upcoming gravy work)".
 - This corrects the dump's claim, which Niko had confirmed in bulk as "all correct". The phrase is removed from `resume.md`. Caches in the proxy are a plan, not done; do not claim them.
 - For the hardest parts of the GHEC-DR move (history rewrite, secondary rate limits) Niko pointed to an issue in GitHub's private customer repository for Spotify (number 1097). It contains Spotify internals: only a summary may be committed here. Claude could not open it on 2026-12-14 (no GitHub CLI or work login on this machine).
+
+## Slow merges in the backend monorepo — summary of a GitHub support issue (2026-12-14)
+
+Source: Claude's summary of issue 1097 in GitHub's private customer repository for Spotify, read with Niko's permission on 2026-12-14. Niko asked that only a summary be kept here, so there are no hostnames, paths, console output or raw benchmark tables. Niko opened the issue on 2026-03-09 and GitHub closed it on 2026-03-31. The other party is GitHub's Expert Services engineer.
+
+- Problem: the GitHub Enterprise Server instance was overloaded by the background jobs that compute merge commits for pull requests. A merge in a fresh clone of the backend monorepo took about 25 seconds.
+- Niko's first guess: the repository was badly packed on the server, because running git maintenance on a clone brought the merge down to about 5 seconds.
+- GitHub's engineer explained how GitHub repacks large repositories and doubted that packing was the cause. He asked for checks on the server and for more benchmarks.
+- Niko ran the server checks and a benchmark matrix over both monorepos (backend and client): clone type, how far a branch is behind, kind of maintenance, and the commands merge, merge-base and merge-tree. He published the scripts as gists. Findings:
+  - Repacking of any kind made no real difference; the clone was already well packed.
+  - The speed-up came from writing the commit graph, which git maintenance also does. Benchmarked alone it had the same effect (merge-base from about 14 seconds to about 2).
+  - How many commits a branch is behind matters a great deal. The backend monorepo was importing components with their full git history, about 10 components a day at the time, so its main branch gained about 58,000 commits in three days against about 820 in the client monorepo, roughly 70 times more.
+- Both agreed on the root cause: the imported history, not packing or the server's commit graphs, which were checked and found fresh.
+- Options discussed: slowing or stopping the imports, grafting, or squashing each component into a single commit, which Niko called a last resort at the time. Imports were expected to take another one to two months. Niko also planned to check whether feature branches could be kept more up to date.
+- The issue was later linked from a GitHub proposal of July 2026 to squash the component imports. Claude has not read that proposal.
+- Claude's reading, not confirmed by Niko: this is the background to his "rewriting history … from 3mio to 200k commits (everything squashed) which caused significant slowdown", meaning the imported history caused the slowdown and the squash was the fix. It also explains the merge-commit cache (taste-tester), built "after GitHub's API stopped providing them reliably". Open: who did the squash and when, whether it happened as part of the move to GHEC-DR, and what it changed in numbers.
