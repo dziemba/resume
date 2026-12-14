@@ -2,7 +2,6 @@
 
 ## Scope and format
 
-- What language should it be in?
 - Is there a length target (one page, two pages)?
 
 ## After August 2021
