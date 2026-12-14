@@ -2,7 +2,6 @@
 
 ## Scope and format
 
-- Is the resume aimed at a specific role or kind of company, or general-purpose?
 - What language should it be in?
 - Is there a length target (one page, two pages)?
 
