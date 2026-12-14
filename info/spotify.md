@@ -45,3 +45,24 @@ Facts below were confirmed or corrected by Niko directly. Where they differ from
 
 - The backend monorepo now has about 3k components (the dump's 1,300 was the November 2025 figure).
 - The blog post Niko wrote about monorepo CI is internal only. Niko: "probably not worth mentioning".
+
+### Tingle to Buildkite migration — 2026-12-14
+
+- Tingle is still alive. More than 50% of components have been migrated to Buildkite, and all of the monorepos run on Buildkite.
+- Overall size: about 2,000 repositories ("2000 repos overall I believe"; from memory, not checked).
+- Niko led the migration; many other engineers helped.
+- t2bk meant that most things "just magically worked" when moved, without manual rework.
+- Not clear yet: whether "50%+ of components" and "2,000 repos" count the same thing, and whether 2,000 is everything on CI or only what is being migrated.
+
+### Build identity without long-lived credentials — 2026-12-14
+
+- TBI stands for Tingle Build Identity.
+- It is live. There are no more long-lived keys.
+- Niko built most of it ("I believe I built most of it").
+- Scale: thousands of repositories/keys. No exact count.
+
+### GitHub Enterprise backup and restore — 2026-12-14
+
+- The backup and restore system is still in use.
+- Niko does not know whether GitHub fixed the backup-utils bug upstream. Do not claim an upstream fix.
+- Niko is not sure about the numbers (patch "about 25% faster"; full restore 149 to 108 minutes) or how they relate. They come from his June 2023 internal write-up, not from memory. If a figure is used at all, keep it rough (restores about a quarter faster) and confirm with Niko first.
