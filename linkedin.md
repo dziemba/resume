@@ -28,31 +28,31 @@ Staff Engineer in the Platform organization, working across teams on continuous 
 
 Oct 2020 – Jan 2022 · Berlin, Germany
 
-Backend Engineering Productivity. Ran the company's CI system with my team, and was one of the authors of the Scala and Java libraries that its backend services are built on.
+Backend Engineering Productivity: the company's CI system and the shared Scala and Java libraries for its backend services.
 
 ### SoundCloud — Senior Software Engineer
 
 Jul 2018 – Sep 2020 · Berlin, Germany
 
-Backend Engineering Productivity. Made critical backend services faster, and built tooling that rolled out a code change across hundreds of repositories automatically.
+Backend Engineering Productivity: performance of backend services, and tooling for changes across many repositories.
 
 ### SoundCloud — Senior Software Engineer
 
 Feb 2017 – Jun 2018 · Berlin, Germany
 
-Anti-Abuse. Built real-time systems that fight spam and fraud on the platform and protect accounts from being taken over.
+Anti-Abuse: real-time systems against spam, fraud and account takeover.
 
 ### ad2games — Senior Software Engineer
 
 Aug 2014 – Jan 2017 · Berlin, Germany
 
-Built the company's ad server in Go, which decided in under a millisecond which ad to show.
+Built the company's real-time ad server, in Go.
 
 ### Sykus GbR — Co-Founder and Lead Engineer
 
 Jun 2011 – Jul 2014 · Hannover, Germany
 
-Co-founded a small company while at university and built its product: a Linux system for school computers that sets itself up automatically.
+Co-founded a small company while at university and built its product, a Linux system for school computers.
 
 ## Education
 
