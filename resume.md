@@ -14,7 +14,7 @@ Staff engineer working on developer infrastructure: continuous integration, buil
 
 Berlin · Jan 2022 – present
 
-Part of the Platform organization, with a cross-team scope covering CI, build systems and version control for about 3,000 engineers.
+Part of the Platform organization, with a cross-team scope covering CI, build systems and version control for about 3,000 engineers and 27,000 repositories.
 
 **CI migration to Buildkite, 2023 – present**
 
@@ -33,7 +33,7 @@ Spotify ran two CI systems, one of them built in-house on top of Jenkins with it
 **GitHub platform, 2023 – present**
 
 - Designed and built, mostly alone, the Envoy proxy that all of Spotify's GitHub traffic passes through, both to GitHub Enterprise Server and to GitHub Enterprise Cloud with data residency, which Spotify is moving to. It handles about 500 requests per second from about 3,000 people and several hundred integrations, including third-party services. It attributes every API request to its caller and can rewrite expensive requests, neither of which the cloud product offers. The request data shows what each integration does, which ones exceed rate limits, and which GitHub endpoints are slow or time out. It made it easy to find and block an app that polled the pull request API every second, and it shows who clones the monorepo in full instead of using the tooling that seeds clones from cached tarballs. The filters are written in Rust.
-- Moved developer tooling and services owned by other teams onto the proxy, and worked with GitHub's Expert Services engineer on the hardest technical parts of the move to GitHub Enterprise Cloud. GitHub added an `api_host` setting to its `gh` CLI after I pushed for it. The team has moved the backend and data monorepos and more than 100 other repositories so far.
+- Moved developer tooling and services owned by other teams onto the proxy, and worked with GitHub's Expert Services engineer on the hardest technical parts of the move to GitHub Enterprise Cloud. GitHub added an `api_host` setting to its `gh` CLI after I pushed for it. The team has moved about 600 repositories so far, including the backend and data monorepos.
 - Wrote the RFC for Spotify-owned pull requests, since accepted, which moves pull request data and workflows off GitHub's rate-limited API, and then proved it with a proof of concept: a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, so integrations can move by changing a base URL. Built it within a week by directing AI coding agents against a target they could verify, since every response can be compared with GitHub's own. It held 10 times production load on both Postgres and Bigtable, and GitHub's merge queue merged a pull request approved only through the new system. I am now building the production version with half of the team.
 - Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably. It runs as a production service and seeds its clones from the git tarball cache for the build agents, which I also wrote.
 - Built backup and restore for GitHub Enterprise Server to cloud storage, with monitoring and a recovery plan. Found a bug in GitHub's backup tooling that made restores repeat work, patched it and reported it to GitHub.

@@ -25,9 +25,11 @@ Niko answered the first 20 questions of the second review on 2026-12-14; the ans
 - Proxy reliability: "super reliable", no number.
 - When the first production repository moved to Buildkite; whether CI-caused flakiness went away with RBE in production; who signed off the three big decisions. Not answered, low priority.
 
-## Waiting on Niko
+## Repository counts: partly answered
 
-- Repository counts (he said he will get back on this). Three things to settle together: the total number of repositories on CI (about 2,000 was from memory); whether "about 50% moved to Buildkite" counts repositories or components, given his later "polyrepos mostly still on legacy systems"; and whether "thousands of repositories" in the build-identity bullet fits that total (one key per repository). Until then the draft gives no share for the CI migration.
+- Niko, 2026-12-14: 27k repositories in total, 600 of them (including the monorepos) on GHEC-DR, the rest on GHES. In the draft.
+- Still open: how many of the 27k build on CI (his earlier "about 2,000 repositories", from memory, may be that or may be wrong), and what the earlier "about 50% moved to Buildkite" counted, given "polyrepos mostly still on legacy systems". The draft gives no share for the CI migration until this is settled.
+- "Thousands of repositories" in the build-identity bullet (one key per repository) now fits the total.
 
 ## Second review: what is still open (2026-12-14)
 
