@@ -21,7 +21,7 @@ Confirmed by Niko on 2026-12-14: one Spotify entry with no team names or codenam
 
 - Settled by Niko, 2026-12-14: "without an outage" ("without"); "I now lead the production build with three engineers" ("yes" to leading); the monorepo shares and the history rewrite figures may be published ("yes").
 - History rewrite: not clear whether the "significant slowdown" came from the 3 million commits or from the rewrite. The "secondary rate limit stuff" is not in the draft until he says what was done.
-- "can rewrite expensive requests": still in the draft from the dump; Niko has not given an example.
+- "can rewrite expensive requests": removed, the proxy only logs and blocks (see `spotify.md`).
 - SoundCloud is one entry, "Senior Software Engineer, then Staff Engineer", with the promotion month in the line under the heading. Niko wanted the team move shown ("I think the move makes sense though no?") and asked whether to "fudge it a bit and make the staff promo also the move to backend prod". Claude's answer: no, the move was Jul 2018 and the promotion Oct 2020, and LinkedIn shows both. The sub-headings now read "Backend Engineering Productivity, from Jul 2018" and "Anti-Abuse, until Jun 2018": single dates, not ranges, to keep the parser risk recorded in `draft-review.md` low. Waiting for Niko's OK.
 - "Got GitHub to add an `api_host` setting" for his "I pushed github to build this".
 - `render.py` did not produce the named PDF in Claude's session (headless Chrome exits with an error after writing the file); the page count was checked on a PDF printed directly from `resume.html`.

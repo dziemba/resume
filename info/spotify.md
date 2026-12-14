@@ -280,3 +280,11 @@ Source: Niko, answering Claude's 21 questions. Quotes are his. Where they differ
 ### Languages
 
 - The pipeline compiler, the build identity system and the merge-commit cache are "all java".
+
+## the-pass does not rewrite requests — 2026-12-14
+
+Source: Niko, asked for an example of "can rewrite expensive requests".
+
+- "for now the proxy just logs and blocks certain things. but it would enable us to put caches etc in there easily (this is planned with the upcoming gravy work)".
+- This corrects the dump's claim, which Niko had confirmed in bulk as "all correct". The phrase is removed from `resume.md`. Caches in the proxy are a plan, not done; do not claim them.
+- For the hardest parts of the GHEC-DR move (history rewrite, secondary rate limits) Niko pointed to an issue in GitHub's private customer repository for Spotify (number 1097). It contains Spotify internals: only a summary may be committed here. Claude could not open it on 2026-12-14 (no GitHub CLI or work login on this machine).
