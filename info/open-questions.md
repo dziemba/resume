@@ -33,7 +33,7 @@ Niko answered the first 20 questions of the second review on 2026-12-14; the ans
 
 ## Second review: what is still open (2026-12-14)
 
-All numbered questions are answered except the technologies line. Answers are in `spotify.md`, `soundcloud.md`, `ad2games.md`, `sykus.md`, `skills.md` and `xhive.md`.
+All numbered questions are answered; the skills section is set from Niko's picks (see `skills.md`). Answers are in `spotify.md`, `soundcloud.md`, `ad2games.md`, `sykus.md`, `skills.md` and `xhive.md`.
 
 - Whether BuildBuddy and GitHub Expert Services may be named publicly. Asked twice, not answered.
 - Years on the Spotify sub-sections come from the dump and need Niko's check, build security (2023 – 2024) in particular.
@@ -47,7 +47,6 @@ All numbered questions are answered except the technologies line. Answers are in
 ## To decide when writing
 
 - Spotify teams: mention Pipedream and HotSauce at all? Claude recommends a single entry described by area, with the cross-team scope stated.
-- Skills section: Claude recommends one short line of languages (Java, Go, C++, Rust; Scala and Ruby from earlier jobs) and one of technologies, no keyword list. Niko has not gone through the dump's technology table item by item.
 
 ## Needs an update from Niko before writing
 
