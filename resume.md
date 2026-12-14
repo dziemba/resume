@@ -31,8 +31,8 @@ Part of the Platform organization, with a cross-team scope covering CI, build sy
 
 - Designed and built, mostly alone, the Envoy proxy that all of Spotify's GitHub traffic passes through, with filters written in Rust. It handles about 500 requests per second from about 3,000 people and several hundred integrations. It attributes every API request to its caller and can rewrite expensive requests, neither of which GitHub Enterprise Cloud offers. The request data made it easy to find and block an app that polled the pull request API every second.
 - Worked with GitHub's Expert Services engineer on the hardest technical parts of Spotify's move to GitHub Enterprise Cloud. The team has moved about 600 repositories so far, including the backend and data monorepos.
-- Wrote the RFC for Spotify-owned pull requests, since accepted, which moves pull request data and workflows off GitHub's rate-limited API. Proved it with a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, built within a week by directing AI coding agents against a target they could verify: GitHub's own responses. It held 10 times production load. I am now building the production version with half of the team.
-- Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably. It seeds its clones from the git tarball cache for the build agents, which I also wrote.
+- Wrote the RFC for Spotify-owned pull requests, since accepted, which moves pull request data and workflows off GitHub's rate-limited API. Proved it with a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, built within a week by directing AI coding agents against a target they could verify: GitHub's own responses. It held 10 times production load.
+- Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably.
 
 **Build security, 2023 – 2024**
 
@@ -83,12 +83,9 @@ University of Hannover, Computer Science, 2011 – 2014
 
 ## Skills
 
-- **Languages:** Java, Go, C++; earlier Scala and Ruby
+- **Programming:** Java, Go, C++; earlier Scala and Ruby
 - **CI and build:** Bazel, Buildkite, BuildBuddy remote execution, Docker
 - **Infrastructure:** Kubernetes and GKE, Google Cloud, AWS, Linux, Envoy
 - **Data:** Postgres, Bigtable, BigQuery, Pub/Sub
 - **Version control:** GitHub Enterprise Server and Cloud, git and LFS
-
-## Languages
-
-German (native), English (near-native)
+- **Languages:** German (native), English (near-native)

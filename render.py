@@ -25,29 +25,31 @@ PDF_OUTPUT = ROOT / "resume.pdf"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 CSS = """
-@page { size: A4; margin: 16mm 18mm; }
+@page { size: A4; margin: 14mm 16mm; }
 body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 10pt;
-  line-height: 1.4;
+  font-size: 9.5pt;
+  line-height: 1.35;
   color: #111;
   margin: 0;
 }
 h1 { font-size: 22pt; margin: 0 0 2pt; }
 h2 {
   font-size: 12pt;
-  margin: 16pt 0 6pt;
+  margin: 13pt 0 5pt;
   padding-bottom: 2pt;
   border-bottom: 0.5pt solid #999;
 }
-h3 { font-size: 11pt; margin: 12pt 0 0; }
+h3 { font-size: 11pt; margin: 10pt 0 0; }
 h2, h3, h3 + p { break-after: avoid; }
+/* A bold-only paragraph is a sub-heading: keep it with its first bullet. */
+p:has(> strong:only-child) { break-after: avoid; }
 p { margin: 4pt 0; }
 ul { margin: 4pt 0; padding-left: 14pt; }
 li { margin: 2pt 0; break-inside: avoid; }
 a { color: inherit; text-decoration: none; }
 @media screen {
-  body { max-width: 174mm; margin: 0 auto; padding: 32px 16px; }
+  body { max-width: 178mm; margin: 0 auto; padding: 32px 16px; }
 }
 """
 
