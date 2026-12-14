@@ -4,7 +4,7 @@ Source: `~/Dropbox/Privat/Resume Niko Dziemba Aug 2021.pdf` (resume dated August
 
 ## Senior Software Engineer, Backend
 
-Aug 2014 - Jan 2017 (LinkedIn screenshot, 2026-12-14). No location shown on LinkedIn.
+Aug 2014 - Jan 2017 (LinkedIn screenshot, 2026-12-14). Berlin (Niko, 2026-12-14).
 
 Niko confirmed on 2026-12-14 that "Senior Software Engineer" was the title there.
 

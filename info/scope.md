@@ -5,3 +5,4 @@
 - Length: no target. Keep it long for now and cut later, once all the information is collected (Niko, 2026-12-14).
 - Context: Niko is currently employed at Spotify and looking for something new (Niko, 2026-12-14).
 - Dates: record months as well as years (Niko, 2026-12-14, after first saying years were fine). How dates are displayed is decided at writing time.
+- Titles: Niko asked for consistency between "Staff Engineer" and "Staff Software Engineer" and said the difference does not matter (2026-12-14). Claude's pick: "Staff Engineer" for both SoundCloud and Spotify, matching LinkedIn. Senior roles stay "Senior Software Engineer", as on both LinkedIn and the 2021 resume.

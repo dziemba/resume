@@ -7,7 +7,6 @@
 
 ## SoundCloud
 
-- Title: LinkedIn says "Staff Engineer", the 2021 resume says "Staff Software Engineer". Which is correct?
 - Did anything change between August 2021 and leaving in January 2022 (team, notable work)?
 - Several bullets say "various" or "etc." without specifics (organization-wide technical changes, architecture consultations, security measures). Which concrete examples are worth naming?
 - Are there numbers Niko is comfortable stating (CI scale, number of services or repositories, performance gains, number of people mentored)?
@@ -15,7 +14,7 @@
 ## ad2games
 
 - Niko confirmed "Senior Software Engineer" was the title. Claude's reading is that it applied from the start in 2014, with no earlier title; not yet explicitly confirmed.
-- Location, and whether the company needs a one-line description for readers who do not know it.
+- Does the company need a one-line description for readers who do not know it?
 
 ## Sykus GbR
 

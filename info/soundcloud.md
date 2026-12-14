@@ -4,11 +4,11 @@ Source: `~/Dropbox/Privat/Resume Niko Dziemba Aug 2021.pdf` (resume dated August
 
 LinkedIn lists SoundCloud as 5 yrs in total, Feb 2017 - Jan 2022.
 
-## Staff Software Engineer, Backend Engineering Productivity
+## Staff Engineer, Backend Engineering Productivity
 
 Oct 2020 - Jan 2022 (LinkedIn). Berlin, Germany. Full-time.
 
-Title on LinkedIn is "Staff Engineer"; the 2021 resume says "Staff Software Engineer".
+Title on LinkedIn is "Staff Engineer"; the 2021 resume says "Staff Software Engineer". Using "Staff Engineer" (see `scope.md`).
 
 - Designed, implemented and maintained various internal Scala/Java libraries that are used by hundreds of services (HTTP / Protobuf RPC, DNS-based load balancing, monitoring adapters etc.)
 - Responsible for creating and maintaining a self-hosted CI system, optimized for maximum performance and high scalability (hosted in AWS/GCP)
