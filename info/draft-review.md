@@ -34,3 +34,28 @@ Claude's assessment of `resume.md` (the long first draft) from the point of view
 - Second review, 2026-12-14 (details in `spotify.md` and the other topic files). Now in the draft: why the CI migration happened, the team of six and the pull-request rollout, a before figure for remote execution (more than 20 minutes), two concrete uses of the proxy's data, about 3,000 engineers and 27,000 repositories near the top, years on the Spotify sub-sections, the LinkedIn link. Removed: the 1:1 line, "about half of 2,000 repositories", two vague SoundCloud bullets, and the claim that he created SoundCloud's CI system.
 - Points above that stay true: no measured before-and-after for the CI migration, no cost saving to claim, and the draft is still more than three pages.
 - First cut, 2026-12-14: the draft went from 1,589 to about 1,200 words (see `open-questions.md` for what was removed). Still above the two-page target of 900 to 1,000 words.
+
+## Third review, of the two-page PDF (2026-12-14)
+
+Claude's assessment after reading `resume.pdf` cold, as a recruiter or hiring manager would. Opinions, not facts from Niko.
+
+### Red flags and gaps
+
+1. The two "present" projects read as barely started once the reader does the arithmetic. The opener says 27,000 repositories; the GitHub bullet says "about 600 repositories so far"; the CI bullet says the rest move in 2027, three years in, with no share given. The page never says that the monorepos are where development is moving, which is what makes the order sensible. A share of builds or engineers would fix it.
+2. It reads as a strong solo builder more than a staff engineer. "Mostly alone", "most of", "mostly on my own" and the summary's "build the core of the system myself" outweigh the one "led". The influence evidence in `info/` is off the page or phrased as paperwork ("Wrote the RFC"): three large decisions made on his recommendation, the data monorepo reusing his setup, GitHub adding `api_host` to `gh` at his push, other teams' tooling moved onto the proxy.
+3. Only one before-and-after on the page (20+ minutes to 3 to 5), and it is the last sentence of the longest bullet. The CI migration has none.
+4. The proxy carries all GitHub traffic and the page says nothing about its availability. First question an EM asks.
+5. The Expert Services bullet is the weakest on page 1: no named problem, and its one number belongs to other people's work.
+6. SoundCloud: five years, seven bullets, no results, and the promotion to Staff is hidden because the three roles look like three jobs.
+7. Education has no degree and the same dates as Sykus. Known; interview answer is in `job-search.md`.
+8. Skills against experience: Rust is in the flagship bullet but not in the skills; Java is his main language and appears nowhere in the Spotify entry; Postgres and Bigtable have thin backing.
+9. Sub-section years are unverified by Niko; a reference check or interview could expose a wrong one.
+
+### Strengths that are under-presented
+
+- Decisions won (buy Buildkite, self-host remote execution, Spotify-owned pull requests).
+- Leverage: six engineers serving 3,000; the compiler that let the team migrate others by pull request; the data monorepo copying the backend setup.
+- The proxy: his most distinctive work, third on the page under the bland heading "GitHub platform".
+- Finished work with complete outcomes (no long-lived keys left; all monorepo builds off the legacy system) sits below unfinished work.
+- Range before developer infrastructure, and the compiler thread (endil, then the pipeline compiler at work).
+- Xhive's engineering discipline (tests, real-time sanitizers) is invisible behind "a groove box I make techno with".
