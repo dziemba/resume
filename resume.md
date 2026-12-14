@@ -88,7 +88,7 @@ Hannover · Jun 2011 – Jul 2014
 
 - Co-founded a small company with a friend while at university. We built and sold a complete system for school computers: Linux machines provisioned automatically over network boot, central file storage for students, filtered web access, and classroom controls for teachers such as locking screens.
 
-## Personal project
+## Personal projects
 
 ### Xhive
 
@@ -98,6 +98,12 @@ Hannover · Jun 2011 – Jul 2014
 - Includes custom firmware for two hardware MIDI controllers.
 - Hand-written for the first two years. Since late 2026 I build it by directing AI coding agents, checked by about 5,000 automated tests, thread and real-time sanitizer builds, and benchmarks.
 - I have finished tracks with it and recorded a one-hour set.
+
+### endil
+
+2020 – 2021
+
+- A small statically typed programming language and its compiler, written in Scala: lexer, parser, type checker, generics through specialization, and its own intermediate representation. It compiles to native code through LLVM and includes a bare-metal Raspberry Pi target.
 
 ## Education
 
