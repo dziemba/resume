@@ -59,3 +59,14 @@ Claude's assessment after reading `resume.pdf` cold, as a recruiter or hiring ma
 - Finished work with complete outcomes (no long-lived keys left; all monorepo builds off the legacy system) sits below unfinished work.
 - Range before developer infrastructure, and the compiler thread (endil, then the pipeline compiler at work).
 - Xhive's engineering discipline (tests, real-time sanitizers) is invisible behind "a groove box I make techno with".
+
+## PDF check for parsing software and AI tools (2026-12-14)
+
+Claude's assessment, from inspecting `resume.pdf` with exiftool, pypdf, pdfminer, PyMuPDF and pdfium. No real applicant tracking system was tested.
+
+- Metadata: Title "Niko Dziemba", Creator is the headless Chrome user-agent string, Producer "Skia/PDF", creation date, language `en`. No Author, no XMP, no document ID, no file paths or source names, no hidden text, no edit history. Niko: the Creator string is fine, leave it.
+- Ligatures: fixed (commit e1e6af7). Chrome wrote fi/ff/ffi/fl as ligature characters into the text layer, so 11 words (Staff, configuration, workflows, profiling and others) could not be found by search. `font-variant-ligatures: none` in `render.py`.
+- Bold text, open: Chrome maps the space in Helvetica Neue Bold to a line feed in the font's text map and corrects it with an ActualText span. pdfium and PyMuPDF honour the span; pdfminer and pypdf do not, and read every bold line one word per line (name, job headings, section headings, the bold skill labels). Two fixes tested: Helvetica or Arial instead of Helvetica Neue (no such problem, still two pages, visible change), or repairing the four font maps with pypdf after Chrome (no visible change, all four engines then read the lines whole).
+- Sub-section years inside the Spotify entry ("CI migration to Buildkite, 2023 – present"): a rule-based parser could take a date range in a heading for a separate job. Same years that are unverified (review item 9) and that Niko was unsure about.
+- Fine as it is: single column, no tables, images or page headers; reading order matches `resume.md` in all four engines; standard section names; bullets carry no stray characters; the LinkedIn link holds the full URL.
+- Small: the email is plain text, not a `mailto:` link. The file should go out under a name with Niko's name in it, not `resume.pdf`.
