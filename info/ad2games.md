@@ -1,0 +1,10 @@
+# ad2games
+
+Source: `~/Dropbox/Privat/Resume Niko Dziemba Aug 2021.pdf` (resume dated August 2021). Bullets are copied verbatim from that resume.
+
+## Senior Software Engineer, Backend
+
+2014 - 2017
+
+- Implemented a high-performance ad-server that served thousands of req/s with sub-millisecond latencies
+- Contributed to various internal Golang/Ruby backend systems
