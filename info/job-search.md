@@ -67,8 +67,28 @@ Niko's minimum is 200k EUR liquid compensation. Rough sort from approximate pay 
 
 ## Practical points
 
-- Dutch expat tax ruling: employees recruited from abroad can have part of their salary exempted from income tax for several years. As far as Claude knows, the contract must be signed while still living outside the Netherlands. Rules have been changing; Niko should check with a Dutch tax adviser before setting a moving date.
+- Dutch expat tax ruling ("30% ruling", 27% for anyone starting from 1 January 2027): see the section below. Sign the contract while still living in Berlin, and check with a Dutch tax adviser before setting a moving date.
 - Possible variant of the resume for trading-firm platform roles: move performance work and the C++ projects up.
+
+## Working through an Employer of Record, and the expat tax ruling — Claude's research (2026-12-14)
+
+Niko asked whether a job with an international company that has no Dutch entity and hires him through an Employer of Record (EOR) comes with the regular employee rights, and whether he gets the expat tax ruling. From Claude's general knowledge plus a web search on 2026-12-14; not legal or tax advice, and not checked by an adviser.
+
+Rights:
+
+- The EOR is a Dutch company and becomes the legal employer. Dutch employment law applies in full: dismissal protection, at least 20 days' holiday at full-time, 8% holiday allowance, sick pay of at least 70% for up to two years, transition payment on dismissal, and the social insurances (unemployment, disability, state pension).
+- An EOR normally counts as payrolling under Dutch law. Payroll employees are entitled to the same terms as comparable staff of the client (or of the client's sector if it has none in the Netherlands), and to an "adequate" pension with a minimum employer contribution.
+- Claims go against the EOR, not the foreign company. If the company ends its contract with the EOR, the EOR still has to follow Dutch dismissal rules, which in practice means a settlement offer.
+- Things to check in an offer: permanent or fixed-term contract, pension contribution, how equity is granted and taxed (it comes from the foreign parent, outside the EOR contract), and whether the EOR is registered under the Wtta (admission scheme for companies that lend out staff; rules apply from 1 January 2027, lending without admission is banned from 1 January 2028).
+
+Expat ruling:
+
+- Works with an EOR: the employer must be a Dutch payroll-tax withholding agent, and the EOR is one. Employer and employee apply jointly, so the EOR has to agree; get it into the contract. Apply within four months of the start date.
+- Conditions: recruited from abroad; lived more than 150 km from the Dutch border for more than 16 of the 24 months before the first working day (Berlin is far enough); salary above the threshold. Maximum five years.
+- Rate: 27% tax-free for rulings starting from 1 January 2027 (it was 30%). Proposed 2027 salary threshold about EUR 50,436 taxable salary, before indexation; the final figure was not found. The allowance only applies up to a salary cap (EUR 262,000 in 2026, from Claude's memory, not verified).
+- The ruling does not move automatically to a new employer. A new application is needed, and the gap between jobs must be at most three months (from Claude's memory, not verified). This also applies if the company later opens a Dutch entity and takes him over from the EOR.
+
+Sources: [business.gov.nl on the 27% change](https://business.gov.nl/amendment/30-percent-ruling-compensation-down-to-27-percent/), [business.gov.nl on the ruling](https://business.gov.nl/regulations/30-percent-ruling/), [BDO](https://www.bdo.nl/en-gb/insights/2027-the-year-of-the-27-ruling), [Rijksoverheid on the Wtta](https://www.rijksoverheid.nl/themas/werk/hervormingen-arbeidsmarkt/aanpak-missstanden-bij-uitzendbureaus-en-andere-uitleners).
 
 ## Interview notes
 
