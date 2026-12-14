@@ -4,11 +4,12 @@ Sources: Niko (2026-12-14), a screenshot of Niko's LinkedIn profile (2026-12-14)
 
 ## Staff Engineer
 
-Feb 2022 - Present (LinkedIn). Berlin, Germany. Full-time.
+Joined on 31 January 2022 (Niko, 2026-12-14). LinkedIn shows Feb 2022 - Present. Berlin, Germany. Full-time.
 
-- Joined after SoundCloud as a staff engineer (Niko).
+- Joined as Staff Engineer; the title has been the same since day one (Niko, 2026-12-14).
 - Still employed there as of 2026-12-14.
-- Platform organization. Teams: Pipedream (CI platform), then HotSauce (CI, version control and code review). From `spotify-dump.md`.
+- Platform organization. Mostly focused on Pipedream (CI platform) in 2022 - 2025 and HotSauce (CI, version control and code review) in 2026; Niko confirmed those years (2026-12-14).
+- Officially his scope was always cross-team, so he is not sure the teams should be shown as separate entries on the resume. Claude's recommendation: one Spotify entry, described by area (CI, build systems, version control) with the cross-team scope stated, and no split by team. To be settled when writing.
 
 ## Detailed material
 
