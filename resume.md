@@ -2,7 +2,7 @@
 
 Staff Engineer, developer infrastructure
 
-Berlin, Germany (relocating to Amsterdam in 2027) · EU citizen · niko@dziemba.com
+Berlin, Germany (relocating to Amsterdam in 2027) · EU citizen · niko@dziemba.com · [linkedin.com/in/niko-dziemba](https://www.linkedin.com/in/niko-dziemba/)
 
 ## Summary
 
