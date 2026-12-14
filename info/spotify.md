@@ -225,3 +225,10 @@ Niko's answers to the numbered questions in `open-questions.md`, in his words wh
 
 - Niko: "spotify has 27k repos currently, 600 (incl the monorepos) on ghec-dr, the rest still on ghes". This replaces the earlier "more than a hundred polyrepos" on GHEC-DR.
 - How the 27k relates to the earlier "about 2,000 repositories" for CI is not settled; see `open-questions.md`.
+
+## Third review answers — 2026-12-14
+
+Source: Niko, replying to the third review in `draft-review.md`.
+
+- Monorepos as the outcome: "the main blockers/bottlenecks were the monorepos, which are now on ghec-dr and buildkite. so that's a huge win, and we're just left with the long-tail." He proposes to "remove the repo count completely and just focus on monorepo outcomes". Claude's note: the section "the-pass and the move to GitHub Enterprise Cloud" above records the client monorepo's move to GHEC-DR as planned for January 2027; asked Niko which monorepos he means.
+- Solo work and enabling teams: "yes, I built a lot of stuff solo. I like that. but it doesn't go over well. I also like enabling teams in the right setting. so let's fudge the resume a bit in that direction but without lying."
