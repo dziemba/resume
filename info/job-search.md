@@ -88,6 +88,15 @@ Expat ruling:
 - Rate: 27% tax-free for rulings starting from 1 January 2027 (it was 30%). Proposed 2027 salary threshold about EUR 50,436 taxable salary, before indexation; the final figure was not found. The allowance only applies up to a salary cap (EUR 262,000 in 2026, from Claude's memory, not verified).
 - The ruling does not move automatically to a new employer. A new application is needed, and the gap between jobs must be at most three months (from Claude's memory, not verified). This also applies if the company later opens a Dutch entity and takes him over from the EOR.
 
+Order of steps (Niko asked on 2026-12-14 whether anything comes before finding a job; from Claude's general knowledge, not verified):
+
+- Nothing has to happen before the job search. Finding the job and signing the contract is the first step.
+- Until the contract is signed: do not register at a Dutch address, do not deregister from Berlin, and do not start working from the Netherlands. Any of these can cost him the "recruited from abroad" status.
+- Keep proof of living in Berlin for the last 24 months (registration certificate, rental contract, bills) for the application.
+- During the offer stage: get the employer's agreement to apply for the ruling written into the contract.
+- After signing: resign at Spotify (3 months' notice), look for housing, move, register with the municipality to get a citizen service number (BSN), take out Dutch health insurance within four months of registering, file the ruling application within four months of the start date.
+- As an EU citizen he needs no visa or work permit.
+
 Sources: [business.gov.nl on the 27% change](https://business.gov.nl/amendment/30-percent-ruling-compensation-down-to-27-percent/), [business.gov.nl on the ruling](https://business.gov.nl/regulations/30-percent-ruling/), [BDO](https://www.bdo.nl/en-gb/insights/2027-the-year-of-the-27-ruling), [Rijksoverheid on the Wtta](https://www.rijksoverheid.nl/themas/werk/hervormingen-arbeidsmarkt/aanpak-missstanden-bij-uitzendbureaus-en-andere-uitleners).
 
 ## Interview notes
