@@ -131,3 +131,82 @@ Niko confirmed as "all correct" the claims Claude listed from the dump files: he
 
 - In Niko's words: it "allows us to see exactly each single api request in detail, so we can ask which integration is doing what, exceeds rate limits, which endpoints are slow/timeout on GH side" and more.
 - This is the part of the proxy work he values most alongside the networking: the data for analysis and later problem-solving.
+
+## Answers to the second review — 2026-12-14
+
+Niko's answers to the numbered questions in `open-questions.md`, in his words where quoted. Where they differ from earlier sections of this file or from the dump files, these take precedence.
+
+### Why the CI migration happened
+
+- "We had two systems: TeamCity (for client use-cases) and Tingle for mostly everything else. Tingle was Spotify-built with tons of custom complexity. it used jenkins under the hood but all the job orchestartion was hand-built. Having two systems was a lot of maintenance effort, and building a custom CI system also not worth it. So we consolidated on the market leader buildkite at that point. We still do all the agent/infra hosting ourselves, but orchestration is handled by buildkite".
+
+### What Buildkite gives that Tingle did not
+
+- "Tingle only had a single agent per pipeline. Buildkite allows fully concurrent steps, on K8s, with differernt architectures (amd,arm64) and also with GPU support and various cpu/mem sizes, all on an auto-scaling K8s cluster".
+- No measured before-and-after figures (build time, queue time, flakiness, cost) were given, and no share for pipelines that worked unchanged through the compiler.
+
+### State and order of the CI migration
+
+- "monorepos all on BK. polyrepos mostly still on legacy systems but will all be moved in 2027".
+- Why the monorepos went first: "legacy systems couldn't handle the scale/infra/size requirements of the monorepos. so they had prio. since we're moving most stuff into monorepos, polyrepos got downprioritized since they work fine for now on the legacy systems."
+- Of the monorepos, the backend and data monorepos were Niko's work ("backend+data was me"). The client monorepo was not (see "Monorepos on Buildkite" above).
+- Claude's note: "polyrepos mostly still on legacy" sits badly with the earlier "about 2,000 repositories in total, of which about 50% have moved". Possibly the 50% counts components, with the monorepo components included. Niko is checking the repository count (question 1), so the draft carries no share until he reports back.
+- When the first production repository moved was not answered.
+
+### Team and rollout
+
+- "6 engineers in the CI teeam." Whether the six include Niko is not stated.
+- "we made the move painless (just a single line change usually in the pipeline config), so we sent out PRs and only had the owning teams approve/merge them."
+- "We had an EM/PM doing their job, I did the tech part but was also heavily involved in business stuff".
+- This replaces the earlier "many other engineers helped" as the description of who worked on it.
+
+### Buildkite platform
+
+- "Built much of" the agent platform is the right wording ("much of is probably fine"). On the colleague named in the dump as author of the MVP architecture doc: "I don't think annelle did much tbh".
+
+### Remote build execution
+
+- The earlier cluster was a BuildBuddy proof of concept: "BB cluster was hand-built by the monorepo folks in a day or so, it was just a POC. I crated the productionized version of it".
+- Before RBE: "we had 20min+ builds on a single agnet just doing bazel build itself".
+- Whether CI-caused flakiness went away in production was not answered.
+
+### the-pass
+
+- It covers both GHES and GHEC-DR, "and literally everything goes through it now (browser traffic is just TLS pass through), everything else is tls-terminated".
+- "`gh` cli got a new api_host key because I pushed github to build this".
+- Reliability: "super reliable".
+- Examples of what its data made possible: "we caught a vibecoded app that lists PRs aggressively by polling the API every second. this was super easy to identify and block in the proxy. we also inspect git traffic so we can see who does full clones of the monorepo and isn't using the spotify-provided installer wrapper that uses the GCS tarballs".
+- About 3,000 is also the number of engineers the CI platform serves ("yes").
+
+### Git tarball cache and taste-tester
+
+- The draft's cache bullet covers both services from the dump: the git tarball cache (buildkite-git-cacher) and taste-tester. "taste-tester then uses the tarballs to seed its initial clone."
+- When he built taste-tester: "not sure when I built it, probably a few months ago".
+- The dump says he rewrote the tarball cache as a Java service; Niko has not said in his own words whether he created or rewrote it.
+
+### Build identity
+
+- "one key per repo. we did this in 2024 I believe? but not sure". Do not state the year until he is sure.
+
+### Decisions made on his recommendation
+
+- Confirmed as "the 3 big ones": buying Buildkite instead of building a second version of the in-house system, self-hosting remote build execution, and Spotify-owned pull requests. Who signed off was not answered.
+
+### Interviewing and on-call
+
+- He did both, "but nothing interesting there". Not resume material. The question about open-source contributions was not answered.
+
+### Gravy update
+
+- Both exit criteria the gravy file leaves unreported were met ("yes").
+- The production version is being built by "me and half of the team".
+- The "Spotify-owned Pull Requests" RFC is accepted.
+
+### His role in the GitHub migration
+
+- "the actual migration was done by other engineres in the team (it's mostly just busywork/runbooks etc.)". Niko gave this under the number 20; Claude reads it as the answer to the question about his role in the GHES to GHEC-DR migration (number 31 in the list), which showed as a second "20" on his screen.
+- So his part is the proxy and the hard technical problems, not moving the repositories. Do not credit him with the repository moves.
+
+### Hand-written code
+
+- Asked which note is right (no hand-written code in the last year, or Xhive hand-written until about October 2026), Niko answered: "does it matter? we're not including that anyway". Unresolved; the Xhive entry in the draft still says "Hand-written for the first two years".

@@ -6,7 +6,7 @@ Berlin, Germany (relocating to Amsterdam in 2027) · EU citizen · niko@dziemba.
 
 ## Summary
 
-Staff engineer working on developer infrastructure: continuous integration, build systems and version control. At Spotify I set the technical direction for CI and led its migration to Buildkite, built the CI and remote build setup for the Bazel monorepos, and built the proxy that all of Spotify's GitHub traffic runs through. Before that I spent five years at SoundCloud on anti-abuse systems and engineering productivity. I usually write the strategy or RFC and then build the core of the system myself.
+Staff engineer working on developer infrastructure: continuous integration, build systems and version control. At Spotify, where these systems serve about 3,000 engineers, I set the technical direction for CI and led its migration to Buildkite, built the CI and remote build setup for the Bazel monorepos, and built the proxy that all of Spotify's GitHub traffic runs through. Before that I spent five years at SoundCloud on anti-abuse systems and engineering productivity. I usually write the strategy or RFC and then build the core of the system myself.
 
 ## Experience
 
@@ -14,26 +14,28 @@ Staff engineer working on developer infrastructure: continuous integration, buil
 
 Berlin · Jan 2022 – present
 
-Part of the Platform organization, with a cross-team scope covering CI, build systems and version control.
+Part of the Platform organization, with a cross-team scope covering CI, build systems and version control for about 3,000 engineers.
 
 **CI migration to Buildkite**
 
+Spotify ran two CI systems, one of them built in-house on top of Jenkins with its own job orchestration. Maintaining both was a lot of effort, and building our own CI system was not worth it, so we consolidated on Buildkite. Buildkite handles the orchestration, and we still host all agents and infrastructure ourselves.
+
 - Wrote the 2023 technical strategy for Spotify's CI platform and led the three-month evaluation of Buildkite that settled the build-or-buy decision.
-- Led the migration from the legacy Jenkins-based CI system to Buildkite on Kubernetes, with many engineers contributing. About half of roughly 2,000 repositories have moved so far, along with all monorepos.
-- Designed and built the compiler that translates existing build definitions into Buildkite pipelines. Teams switch with a one-line change and can switch back, and most pipelines worked without further changes.
-- Built the Buildkite agent platform on Kubernetes, including autoscaling, agent priority, GPU pools, artifact retention and queue metrics. It runs about 17,000 builds a day on three clusters with 30,000 cores and 90 TiB of memory.
+- Led the migration from the in-house system to Buildkite on Kubernetes, in a CI team of six engineers. The monorepos had priority, because the legacy system could not handle their size. The remaining repositories work fine on the legacy systems for now and are planned to move in 2027.
+- Designed and built the compiler that translates existing build definitions into Buildkite pipelines. Switching is usually a one-line change and can be reverted, and most pipelines worked without further changes. We opened the pull requests ourselves, so the owning teams only had to approve and merge them.
+- Built much of the Buildkite agent platform on Kubernetes, including autoscaling, agent priority, GPU pools, artifact retention and queue metrics. The legacy system gave each pipeline a single agent. Steps now run in parallel on amd64 and ARM machines of different sizes. The platform runs about 17,000 builds a day on three clusters with 30,000 cores and 90 TiB of memory.
 
 **Monorepo CI and remote build execution**
 
 - Designed and built CI for the Bazel backend monorepo, which now has about 3,000 components. After measuring that short-lived Kubernetes pods could not keep Bazel warm, moved to long-lived Buildkite agents with persistent Bazel servers and local SSD caches. All monorepo builds left the legacy system in January 2025, and the data monorepo later started directly on the same setup.
-- Wrote the RFC for remote build execution and delivered it: self-hosted BuildBuddy executors on GKE replaced a hand-built cluster, after a comparison at list prices put a managed service at 2 to 10 times the cost. It runs in production for the backend and data monorepos on 14,000 cores and 50 TiB of memory, and builds for small changes take 3 to 5 minutes.
+- Wrote the RFC for remote build execution and delivered it. The monorepo team had set up a proof-of-concept BuildBuddy cluster by hand, and I built the production version: self-hosted executors on GKE, after a comparison at list prices put a managed service at 2 to 10 times the cost. It runs for the backend and data monorepos on 14,000 cores and 50 TiB of memory. Before it, the Bazel build alone took more than 20 minutes on a single agent. Builds for small changes now take 3 to 5 minutes.
 
 **GitHub platform**
 
-- Designed and built, mostly alone, the Envoy proxy that all of Spotify's GitHub traffic passes through during the move from GitHub Enterprise Server to GitHub Enterprise Cloud with data residency. It handles about 500 requests per second from about 3,000 people and several hundred integrations, including third-party services. It attributes every API request to its caller and can rewrite expensive requests, neither of which the cloud product offers. The request data shows what each integration does, which ones exceed rate limits, and which GitHub endpoints are slow or time out. The filters are written in Rust.
-- Moved developer tooling and services owned by other teams onto the proxy, and worked with GitHub's Expert Services engineer on the hardest technical parts of the migration. Both monorepos and more than 100 other repositories are on GitHub Enterprise Cloud so far.
-- Wrote the RFC for Spotify-owned pull requests, which moves pull request data and workflows off GitHub's rate-limited API, and then proved it with a proof of concept: a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, so integrations can move by changing a base URL. Built it within a week by directing AI coding agents against a target they could verify, since every response can be compared with GitHub's own. It held 10 times production load on both Postgres and Bigtable, and GitHub's merge queue merged a pull request approved only through the new system. It is now being built for production.
-- Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably. It runs as a production service.
+- Designed and built, mostly alone, the Envoy proxy that all of Spotify's GitHub traffic passes through, both to GitHub Enterprise Server and to GitHub Enterprise Cloud with data residency, which Spotify is moving to. It handles about 500 requests per second from about 3,000 people and several hundred integrations, including third-party services. It attributes every API request to its caller and can rewrite expensive requests, neither of which the cloud product offers. The request data shows what each integration does, which ones exceed rate limits, and which GitHub endpoints are slow or time out. It made it easy to find and block an app that polled the pull request API every second, and it shows who clones the monorepo in full instead of using the tooling that seeds clones from cached tarballs. The filters are written in Rust.
+- Moved developer tooling and services owned by other teams onto the proxy, and worked with GitHub's Expert Services engineer on the hardest technical parts of the move to GitHub Enterprise Cloud. GitHub added an `api_host` setting to its `gh` CLI after I pushed for it. The team has moved the backend and data monorepos and more than 100 other repositories so far.
+- Wrote the RFC for Spotify-owned pull requests, since accepted, which moves pull request data and workflows off GitHub's rate-limited API, and then proved it with a proof of concept: a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, so integrations can move by changing a base URL. Built it within a week by directing AI coding agents against a target they could verify, since every response can be compared with GitHub's own. It held 10 times production load on both Postgres and Bigtable, and GitHub's merge queue merged a pull request approved only through the new system. I am now building the production version with half of the team.
+- Created a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably. It runs as a production service and seeds its clones from the git tarball cache for the build agents, which I rewrote.
 - Built backup and restore for GitHub Enterprise Server to cloud storage, with monitoring and a recovery plan. Found a bug in GitHub's backup tooling that made restores repeat work, patched it and reported it to GitHub.
 
 **Build security**
