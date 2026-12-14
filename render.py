@@ -79,6 +79,8 @@ a { color: inherit; text-decoration: none; }
 def repair_bold_spaces(source: Path, target: Path) -> int:
     """Copy the PDF, making spaces in the text layer read as spaces.
 
+    Also drops the Creator entry from the metadata, see the end of the function.
+
     For Helvetica Neue Bold, Chrome maps the space glyph to a line feed in the
     font's ToUnicode map and corrects it with an ActualText span. Text extractors
     that ignore the span (pdfminer, pypdf) then read every bold line one word per
@@ -104,6 +106,12 @@ def repair_bold_spaces(source: Path, target: Path) -> int:
             if fixed != data:
                 to_unicode.set_data(fixed)
                 repaired += 1
+    # Headless Chrome puts its full user-agent string into Creator. It is no use
+    # to anyone reading the resume, so leave it out. Title, Producer and the
+    # dates stay as Chrome wrote them.
+    writer.metadata = {
+        key: value for key, value in reader.metadata.items() if key != "/Creator"
+    }
     writer.write(target)
     return repaired
 
