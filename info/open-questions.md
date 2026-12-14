@@ -2,19 +2,21 @@
 
 Most collection questions are answered. What is left is either optional or a decision for the writing phase.
 
-## First draft: status
+## Draft status
 
-- Dump-based claims: Claude listed them to Niko on 2026-12-14 (the 2023 CI strategy, leading the Buildkite evaluation, the Jenkins-based legacy system, the monorepo design story and the January 2025 date, what the proxy does that GitHub's cloud does not, gravy built within a week, the backup-utils bug, about 50 RFCs). Niko: "all correct". A few smaller ones were not named one by one but match what he said earlier (the one-line switch to Buildkite, RBE replacing a hand-built cluster, moving other teams' tooling onto the proxy, the pull-through cache running in production, gravy holding 10x load).
-- Scale figures: Niko approved including any figures that are good for the resume (2026-12-14).
-- Still open from the draft review: anything that sounds unlike Niko, and what to cut first.
+- `resume.md` is still the long first draft (about 1,300 words, roughly three pages).
+- Claude proposed cutting it to about two pages in Niko's confirmed priority order: fold strategy and evaluation into the migration bullet, merge the proxy bullets, shorten gravy, combine RFCs and mentoring, and drop backup and restore, the pull-through git cache and the vaguest SoundCloud bullets. Niko has not yet said to go ahead, so the cut has not been made.
+- Dump-based claims: confirmed by Niko as "all correct" (see `spotify.md`).
+- Scale figures: approved by Niko.
+- Still open: anything that sounds unlike Niko.
 
 Choices Claude made in the draft, not yet commented on by Niko:
 
 - Spotify start shown as Jan 2022 (he joined on 31 January; LinkedIn says Feb 2022).
-- One Spotify entry grouped by area, with no team names and no internal codenames.
-- Left out: Helios removal, the GitLab evaluation, the security working groups and container signing, the 2022-2023 reliability work, the smaller 2026 services, PR counts.
+- One Spotify entry with no team names and no internal codenames.
+- Never included: Helios removal, the GitLab evaluation, the security working groups and container signing, the 2022-2023 reliability work, the smaller 2026 services, PR counts.
 - A summary paragraph and a skills section, both short.
-- endil added as a one-line personal project. Niko confirmed it ran on a physical Raspberry Pi; the repository is private, so no link.
+- No LinkedIn link. Claude recommends adding one once Niko has updated the profile.
 
 ## Gaps found in Claude's review of the first draft (2026-12-14)
 
