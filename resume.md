@@ -29,10 +29,10 @@ Part of the Platform organization, with a cross-team scope covering CI, build sy
 
 **GitHub platform**
 
-- Designed and built the Envoy proxy that all of Spotify's GitHub traffic passes through, with filters written in Rust: about 500 requests per second from about 3,000 people and several hundred integrations. It attributes every API request to its caller and can rewrite expensive requests, neither of which GitHub Enterprise Cloud offers. The request data made it easy to find and block an app that polled the pull request API every second. It has carried all traffic since May 2026 without a major outage: changes go out in stages, behind thousands of automated tests.
+- Designed and built the Envoy proxy that all of Spotify's GitHub traffic passes through, with filters written in Rust: about 500 requests per second from about 3,000 people and several hundred integrations. It attributes every API request to its caller and can rewrite expensive requests, neither of which GitHub Enterprise Cloud offers. The request data made it easy to find and block an app that polled the pull request API every second. It has carried all traffic since May 2026 without an outage: changes go out in stages, behind thousands of automated tests.
 - Moved more than 100 integrations owned by other teams onto the proxy. Most came for free through the GitHub client library my team owns. For the rest I wrote the documentation and opened the pull requests, so the teams only had to approve. Got GitHub to add an `api_host` setting to its `gh` CLI, so that people use it as normal while every API request goes through the proxy.
 - Worked with GitHub's Expert Services engineer on the hardest parts of moving the backend and data monorepos to GitHub Enterprise Cloud, such as rewriting the backend monorepo's history from 3 million commits down to 200,000.
-- Proposed Spotify-owned pull requests, which move pull request data and workflows off GitHub's rate-limited API. The RFC is accepted. Proved it with a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, built within a week by directing AI coding agents against a target they could verify: GitHub's own responses. It held 10 times production load, and I am now building the production version with three engineers.
+- Proposed Spotify-owned pull requests, which move pull request data and workflows off GitHub's rate-limited API. The RFC is accepted. Proved it with a GitHub-compatible REST and GraphQL API served from Spotify's own datastore, built within a week by directing AI coding agents against a target they could verify: GitHub's own responses. It held 10 times production load, and I now lead the production build with three engineers.
 - Wrote two git caches in Java: a pull-through cache for git and LFS that also computes merge commits for pull requests, after GitHub's API stopped providing them reliably, and the tarball cache that CI agents start from. A full clone of a large monorepo takes 20 minutes. Fetching and unpacking the tarball takes one.
 
 **Build security**
@@ -43,14 +43,14 @@ Part of the Platform organization, with a cross-team scope covering CI, build sy
 
 Berlin · Feb 2017 – Jan 2022 · promoted to Staff Engineer in Oct 2020
 
-**Backend Engineering Productivity**
+**Backend Engineering Productivity, from Jul 2018**
 
 - Ran the self-hosted CI system in a team of four: a GoCD server with self-managed agents on AWS and GCP, with about 500 pipelines used by about 150 engineers. We made its configuration fully declarative.
 - One of several authors of the internal Scala and Java libraries used by hundreds of services, covering HTTP and Protobuf RPC, DNS-based load balancing and monitoring adapters.
 - Improved the performance of critical JVM backend services through profiling, load testing, A/B testing and GC tuning.
 - Built tooling that applied a change across hundreds of git repositories and opened the pull requests automatically, used for dependency upgrades and other mechanical changes.
 
-**Anti-Abuse**
+**Anti-Abuse, until Jun 2018**
 
 - Designed, built and maintained real-time systems in Scala that fight spam and fraud in signups, messages and comments.
 - Implemented protections against account takeover, such as logins with stolen credentials and brute-force attacks.
