@@ -122,3 +122,7 @@ Facts below were confirmed or corrected by Niko directly. Where they differ from
 
 - The two sets of figures are separate: 30k cores and 90 TiB RAM for CI agents, and 14k cores and 50 TiB RAM for RBE workers.
 - About 2,000 repositories in total, of which about 50% have moved to Buildkite.
+
+### Dump-based claims in the first draft — 2026-12-14
+
+Niko confirmed as "all correct" the claims Claude listed from the dump files: he wrote the 2023 CI strategy; he led the three-month Buildkite evaluation; the legacy CI system is Jenkins-based; the monorepo design story (short-lived pods could not keep Bazel warm, long-lived agents with persistent Bazel servers and local SSD caches, all monorepo builds off the legacy system in January 2025); the proxy attributes every request to its caller and can rewrite expensive requests, which GitHub's cloud does not offer; gravy was built within a week; he found, patched and reported the backup-utils bug; about 50 RFCs, design docs and strategy docs.

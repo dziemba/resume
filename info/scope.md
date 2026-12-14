@@ -11,3 +11,4 @@
 - Internal names: describe internal systems by what they do, not by codename (Niko, 2026-12-14). Public products can be named.
 - Public facts: Spotify's moves to Buildkite and to GitHub Enterprise Cloud are public and can be mentioned (Niko, 2026-12-14).
 - PR counts: probably not on the resume (Niko, 2026-12-14).
+- Figures: scale figures (cores, memory, builds per day, requests per second, repository counts) may appear on the resume where they help (Niko, 2026-12-14).
